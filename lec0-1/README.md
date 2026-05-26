@@ -1,8 +1,19 @@
 
-# Binary Representations
+# Data Representations
 
-As humans, we are used to counting in base 10, we have 10 distinct digits: 0,1,2,3,4,5,6,7,8,9.
-When we parse a number, 1,431 for example, we understand this value as being $1*1000 + 4*100 + 3*10 +1$. Effectively, each digit is a *weight* applied to a power of 10.
+There are two key components of a computer system:
+
+1. **Data:** The information in our system
+2. **Computation:** The ability to manipulate and reason about that information
+
+To start our deep dive into the world of computer systems we will go from the ground up. We will start with **data** and how information is represented, stored, and encoded in a computer system.
+
+Understanding first how data is represented, will help us later understand how we can **compute** on that data.
+
+## Binary
+
+As humans, we are used to counting in **base 10**, we have 10 distinct digits: $0,1,2,3,4,5,6,7,8,9$.
+When we parse a number, $1,431$ for example, we understand this value as being $1*1000 + 4*100 + 3*10 +1$. Effectively, each digit is a *weight* applied to a power of 10.
 
 Computers, naturally, however only have access to 2 distinct values LOW (voltage) and HIGH. Thus, it is natural to represent values in **base 2** when we are talking about data in computing systems.
 
@@ -21,7 +32,7 @@ venv/bin/python3 -m lec0-1.q2 not 4 outputs/lec0-1/q2-1.svg
 venv/bin/python3 -m lec0-1.q2 not 6 outputs/lec0-1/q2-2.svg
 ```
 
-# 2's Complement Circle
+## 2's Complement Circle
 
 Now, what about negative values? 
 
@@ -58,7 +69,7 @@ This would result in **overflow** as we can not represent 9 in 4-bit 2's complem
 venv/bin/python3 -m lec0-1.q1
 ```
 
-# Binary Representations with Negatives
+## Binary Representations with Negatives
 
 Write the following signed integer in 2's complement binary.
 
@@ -73,7 +84,7 @@ Write the following signed integer in 2's complement binary.
 	venv/bin/python3 -m lec0-1.q2 negative 6 outputs/lec0-1/q2-4.svg
 ```
 
-# Binary Arithmetic
+## Binary Arithmetic
 
 Consider we can also do arithmetic with binary values just as we can with decimal values.
 
@@ -89,7 +100,7 @@ However, now when we do 1+1 in a single column, we must carry a 1 (from the resu
 	venv/bin/python3 -m lec0-1.q3 outputs/lec0-1/q3-2.svg
 ```
 
-# Hex to Binary, Binary to Hex
+## Hex to Binary, Binary to Hex
 
 Now, in computer systems it can become unwieldy and error-prone to transcribe long binary values by hand!
 Furthermore, we have seen that translating from decimal->binary or vice versa requires a bit of math.
@@ -112,7 +123,7 @@ Complete the table below.
 ```
 
 
-# Hex Representation
+## Hex Representation
 
 Complete the following binary->hex conversions or hex->binary conversions. This should be far easier than working with binary->decimal for example! 
 

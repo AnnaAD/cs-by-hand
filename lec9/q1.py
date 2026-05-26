@@ -5,7 +5,7 @@ from svg_truthtable import draw_table
 from svg_code import draw_code
 import subprocess
 
-
+from asm_transpiler import strip_lea
 
 
 import sys
@@ -39,6 +39,8 @@ print(content)
 matches = re.findall(r"func:(?:.*\s)*ret", content)
 print(matches)
 content = matches[0]
+
+content = strip_lea(content)
 
 print(content)
 draw_code(dwg,10,10,300,300, content, True, 500, 4)

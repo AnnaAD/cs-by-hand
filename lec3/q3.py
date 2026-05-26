@@ -32,7 +32,7 @@ def draw_flip_flop(dwg,x,y):
     x2,y2= d2["inputs"][0]
 
     dwg.add(dwg.text(
-        "★",
+        "*",
         insert=((x1+x2)*0.5,(y1+y2)*0.5 - 15),
         text_anchor = "middle",
         font_size=20
@@ -55,7 +55,7 @@ def draw_data_row(dwg,x,y,tick_width,num_ticks,row_height, clk = True):
     if(not clk):
         tick_width = random.randint(start_width//2, start_width*2)
     dx = 0
-    high = 0        
+    high = 1        
     path_commands.append(("M", (x,y)))
     for i in range(num_ticks):
         path_commands.append(("L", (x+dx, (high*row_height)+y)))
@@ -83,7 +83,7 @@ def draw_waveform_plot(dwg,x,y, width, row_height, row_margin):
     ))
 
     dy = row_height / 2
-    for i in ["Q", "★", "D", "CLK"]:
+    for i in ["Q", "*", "D", "CLK"]:
         dwg.add(dwg.text(
             i,
             insert=(x - 5, y+ dy),
@@ -111,7 +111,7 @@ draw_flip_flop(dwg,margin,margin*2)
 draw_waveform_plot(dwg, margin,margin*2+flip_flop_height, plot_width, row_height, row_margin)
 
 dwg.add(dwg.text(
-        f"Draw the signal waveform for Q and ★",
+        f"Draw the signal waveform for Q and *",
         insert=(width/2, margin),
         text_anchor="middle",
         font_size=14

@@ -1,4 +1,8 @@
 
+# Logic and Computation
+
+In this section we will begin to understand how we can perform computation on input signals.
+
 ## Logic Gates and Truth Tables
 
 A fundamental computer of computer circuitry is the logic gate. Logic gates take in two signals (HIGH/LOW voltages) and output a HIGH or LOW signal in turn.
@@ -60,14 +64,14 @@ Now, circuits are real-world components. Like all real-world processes, they tak
 
 How long? Each circuit module has a timing specification described in two parts:
 
-Tpd is the **propagation delay** which means the time it takes from giving input to getting correct output.
+`Tpd` is the **propagation delay** which means the time it takes from giving input to getting correct output.
 
-Tcd is the **contamination delay** which means the time it takes from giving input to getting some incorrect (contaminated) reading.
+`Tcd` is the **contamination delay** which means the time it takes from giving input to getting some incorrect (contaminated) reading.
 
 Effectively, when building a circuit and combining modules, after giving new input, after the contamination delay elapses we do not want to read from the output until the propagation delay has passed.
 
-1. To calculate Tpd, find the longest path of summed Tpds of each component, along the path form input->output.
-2. To calculate Tcd, find the shortest path of summed Tcds of each component, along the path form input->output.
+1. To calculate `Tpd`, find the longest path of summed `Tpd`s of each component, along the path form input $\rightarrow$ output.
+2. To calculate `Tcd`, find the shortest path of summed `Tcd`s of each component, along the path form input $\rightarrow$ output.
 
 ![problem](../outputs/lec2/q4.pdf)
 <img src="../outputs/lec2/q4.svg"/>

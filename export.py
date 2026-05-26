@@ -5,6 +5,12 @@ header = r"""\documentclass{article}
 \usepackage{hyperref}
 \usepackage[margin=1in,footskip=0.25in]{geometry}
 
+\usepackage{tcolorbox}
+
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1\baselineskip}
+
 \makeatletter
 \def\maxwidth{%
   \ifdim\Gin@nat@width>\linewidth
@@ -43,10 +49,12 @@ header = r"""\documentclass{article}
 folders = ["lec0-1", "lec2", "lec3", "lec4", "lec9"]
 
 output = header
+
+print(header)
 for folder in folders:
     with open(f'{folder}/README.md', 'r') as file:
         content = file.read()
-        print(content)
+        #print(content)
 
         latex_output = pypandoc.convert_text(content, 'latex', format='md')
         output += latex_output

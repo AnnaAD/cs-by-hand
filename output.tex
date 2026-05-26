@@ -3,6 +3,12 @@
 \usepackage{hyperref}
 \usepackage[margin=1in,footskip=0.25in]{geometry}
 
+\usepackage{tcolorbox}
+
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1\baselineskip}
+
 \makeatletter
 \def\maxwidth{%
   \ifdim\Gin@nat@width>\linewidth
@@ -35,13 +41,34 @@
 \begin{document}
 
 \maketitle
-\hypertarget{binary-representations}{%
-\section{Binary Representations}\label{binary-representations}}
+\section{Data Representations}\label{data-representations}
 
-As humans, we are used to counting in base 10, we have 10 distinct
-digits: 0,1,2,3,4,5,6,7,8,9. When we parse a number, 1,431 for example,
-we understand this value as being \(1*1000 + 4*100 + 3*10 +1\).
-Effectively, each digit is a \emph{weight} applied to a power of 10.
+There are two key components of a computer system:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Data:} The information in our system
+\item
+  \textbf{Computation:} The ability to manipulate and reason about that
+  information
+\end{enumerate}
+
+To start our deep dive into the world of computer systems we will go
+from the ground up. We will start with \textbf{data} and how information
+is represented, stored, and encoded in a computer system.
+
+Understanding first how data is represented, will help us later
+understand how we can \textbf{compute} on that data.
+
+\subsection{Binary}\label{binary}
+
+As humans, we are used to counting in \textbf{base 10}, we have 10
+distinct digits: \(0,1,2,3,4,5,6,7,8,9\). When we parse a number,
+\(1,431\) for example, we understand this value as being
+\(1*1000 + 4*100 + 3*10 +1\). Effectively, each digit is a \emph{weight}
+applied to a power of 10.
 
 Computers, naturally, however only have access to 2 distinct values LOW
 (voltage) and HIGH. Thus, it is natural to represent values in
@@ -57,17 +84,16 @@ out the largest possible power of two from the decimal value, write a 1
 in the corresponding digit, and continue to work until you reach the
 ``one's place''.
 
-\includegraphics{outputs/lec0-1/q2-1.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec0-1/q2-1.pdf}}
 
-\includegraphics{outputs/lec0-1/q2-2.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec0-1/q2-2.pdf}}
 
 \begin{verbatim}
 venv/bin/python3 -m lec0-1.q2 not 4 outputs/lec0-1/q2-1.svg
 venv/bin/python3 -m lec0-1.q2 not 6 outputs/lec0-1/q2-2.svg
 \end{verbatim}
 
-\hypertarget{s-complement-circle}{%
-\section{2's Complement Circle}\label{s-complement-circle}}
+\subsection{2's Complement Circle}\label{s-complement-circle}
 
 Now, what about negative values?
 
@@ -88,7 +114,7 @@ value positive 4 in 2's complement, you will need 4 bits: 0100.
 Fill in the circle with the decimal value of the following 4-bit 2's
 complement binary around the circle.
 
-\includegraphics{outputs/lec0-1/q1.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec0-1/q1.pdf}}
 
 Consider drawing arrows on the circle representing:
 
@@ -120,23 +146,21 @@ representation of a negative value in 4-bit 2's complement.
 venv/bin/python3 -m lec0-1.q1
 \end{verbatim}
 
-\hypertarget{binary-representations-with-negatives}{%
-\section{Binary Representations with
-Negatives}\label{binary-representations-with-negatives}}
+\subsection{Binary Representations with
+Negatives}\label{binary-representations-with-negatives}
 
 Write the following signed integer in 2's complement binary.
 
-\includegraphics{outputs/lec0-1/q2-3.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec0-1/q2-3.pdf}}
 
-\includegraphics{outputs/lec0-1/q2-4.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec0-1/q2-4.pdf}}
 
 \begin{verbatim}
     venv/bin/python3 -m lec0-1.q2 negative 4 outputs/lec0-1/q2-3.svg
     venv/bin/python3 -m lec0-1.q2 negative 6 outputs/lec0-1/q2-4.svg
 \end{verbatim}
 
-\hypertarget{binary-arithmetic}{%
-\section{Binary Arithmetic}\label{binary-arithmetic}}
+\subsection{Binary Arithmetic}\label{binary-arithmetic}
 
 Consider we can also do arithmetic with binary values just as we can
 with decimal values.
@@ -145,17 +169,16 @@ However, now when we do 1+1 in a single column, we must carry a 1 (from
 the resulting 10), to the next column. (This is similar to how we would
 carry a ``1'' to the tens place from adding 5+5 in decimal.)
 
-\includegraphics{outputs/lec0-1/q3-1.pdf}
-\includegraphics{outputs/lec0-1/q3-2.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec0-1/q3-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec0-1/q3-2.pdf}}
 
 \begin{verbatim}
     venv/bin/python3 -m lec0-1.q3 outputs/lec0-1/q3-1.svg
     venv/bin/python3 -m lec0-1.q3 outputs/lec0-1/q3-2.svg
 \end{verbatim}
 
-\hypertarget{hex-to-binary-binary-to-hex}{%
-\section{Hex to Binary, Binary to
-Hex}\label{hex-to-binary-binary-to-hex}}
+\subsection{Hex to Binary, Binary to
+Hex}\label{hex-to-binary-binary-to-hex}
 
 Now, in computer systems it can become unwieldy and error-prone to
 transcribe long binary values by hand! Furthermore, we have seen that
@@ -183,14 +206,13 @@ speak)!
 
 Complete the table below.
 
-\includegraphics{outputs/lec0-1/q4.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec0-1/q4.pdf}}
 
 \begin{verbatim}
     venv/bin/python3 -m lec0-1.q4
 \end{verbatim}
 
-\hypertarget{hex-representation}{%
-\section{Hex Representation}\label{hex-representation}}
+\subsection{Hex Representation}\label{hex-representation}
 
 Complete the following binary-\textgreater hex conversions or
 hex-\textgreater binary conversions. This should be far easier than
@@ -198,10 +220,10 @@ working with binary-\textgreater decimal for example!
 
 \textbf{Hint:} Feel free to use the table you completed above.
 
-\includegraphics{outputs/lec0-1/q5-1.pdf}
-\includegraphics{outputs/lec0-1/q5-2.pdf}
-\includegraphics{outputs/lec0-1/q5-3.pdf}
-\includegraphics{outputs/lec0-1/q5-4.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec0-1/q5-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec0-1/q5-2.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec0-1/q5-3.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec0-1/q5-4.pdf}}
 
 \begin{verbatim}
     venv/bin/python3 -m lec0-1.q5 hex 8 outputs/lec0-1/q5-1.svg
@@ -210,9 +232,13 @@ working with binary-\textgreater decimal for example!
     venv/bin/python3 -m lec0-1.q5 bin 16 outputs/lec0-1/q5-4.svg
 \end{verbatim}
 \newpage
-\hypertarget{logic-gates-and-truth-tables}{%
+\section{Logic and Computation}\label{logic-and-computation}
+
+In this section we will begin to understand how we can perform
+computation on input signals.
+
 \subsection{Logic Gates and Truth
-Tables}\label{logic-gates-and-truth-tables}}
+Tables}\label{logic-gates-and-truth-tables}
 
 A fundamental computer of computer circuitry is the logic gate. Logic
 gates take in two signals (HIGH/LOW voltages) and output a HIGH or LOW
@@ -262,15 +288,14 @@ like counting in binary: A=0,B=0 (00), A=0,B=1 (01), A=1\ldots{} On the
 right side of the bolded line, fill in the output given the
 corresponding A and B values.
 
-\includegraphics{outputs/lec2/q2.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec2/q2.pdf}}
 
 \begin{verbatim}
     venv/bin/python3 -m lec2.q2
 \end{verbatim}
 
-\hypertarget{truth-table-sum-of-products-draw-the-circuit}{%
 \subsection{Truth Table, Sum of Products, Draw the
-Circuit}\label{truth-table-sum-of-products-draw-the-circuit}}
+Circuit}\label{truth-table-sum-of-products-draw-the-circuit}
 
 Now, any logic table can be expressed as a ``sum of products expression
 (SOP)''. In turn, any SOP expression can be represented in circuitry!
@@ -293,14 +318,13 @@ Note, that OR is often represented by addition: \(+\), AND is
 represented via multiplication \(\cdot\), and NOT is often represented
 by a bar \(\bar{A}\).
 
-\includegraphics{outputs/lec2/q3.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec2/q3.pdf}}
 
 \begin{verbatim}
     venv/bin/python3 -m lec2.q3
 \end{verbatim}
 
-\hypertarget{timing}{%
-\subsection{Timing}\label{timing}}
+\subsection{Timing}\label{timing}
 
 Now, circuits are real-world components. Like all real-world processes,
 they take time to run and compute!
@@ -308,11 +332,12 @@ they take time to run and compute!
 How long? Each circuit module has a timing specification described in
 two parts:
 
-Tpd is the \textbf{propagation delay} which means the time it takes from
-giving input to getting correct output.
+\texttt{Tpd} is the \textbf{propagation delay} which means the time it
+takes from giving input to getting correct output.
 
-Tcd is the \textbf{contamination delay} which means the time it takes
-from giving input to getting some incorrect (contaminated) reading.
+\texttt{Tcd} is the \textbf{contamination delay} which means the time it
+takes from giving input to getting some incorrect (contaminated)
+reading.
 
 Effectively, when building a circuit and combining modules, after giving
 new input, after the contamination delay elapses we do not want to read
@@ -322,21 +347,22 @@ from the output until the propagation delay has passed.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  To calculate Tpd, find the longest path of summed Tpds of each
-  component, along the path form input-\textgreater output.
+  To calculate \texttt{Tpd}, find the longest path of summed
+  \texttt{Tpd}s of each component, along the path form input
+  \(\rightarrow\) output.
 \item
-  To calculate Tcd, find the shortest path of summed Tcds of each
-  component, along the path form input-\textgreater output.
+  To calculate \texttt{Tcd}, find the shortest path of summed
+  \texttt{Tcd}s of each component, along the path form input
+  \(\rightarrow\) output.
 \end{enumerate}
 
-\includegraphics{outputs/lec2/q4.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec2/q4.pdf}}
 
 \begin{verbatim}
     venv/bin/python3 -m lec2.q4
 \end{verbatim}
 
-\hypertarget{multiplexers}{%
-\subsection{Multiplexers}\label{multiplexers}}
+\subsection{Multiplexers}\label{multiplexers}
 
 Now, a common control component that will be useful for us is known as
 the ``multiplexer'' or MUX.
@@ -350,14 +376,13 @@ MUX with \(K\) select inputs will choose between the values of \(2^K\)
 data inputs.Thus, we will need \texttt{ceil(log\_2(K))} select bits to
 describe which of the K inputs to chose from.
 
-\includegraphics{outputs/lec2/q5.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec2/q5.pdf}}
 
 \begin{verbatim}
     venv/bin/python3 -m lec2.q5
 \end{verbatim}
 
-\hypertarget{the-full-adder}{%
-\subsection{The Full Adder}\label{the-full-adder}}
+\subsection{The Full Adder}\label{the-full-adder}
 
 Now, remember from the last section how we did binary arithmetic. Can we
 represent that operation in circuitry?
@@ -369,14 +394,13 @@ outputs for S (the output value) and Cout (the carry out bit).
 Just as before, we can represent this scenario as a truth table, then an
 SOP expression, and then a circuit.
 
-\includegraphics{outputs/lec2/q6.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec2/q6.pdf}}
 
 \begin{verbatim}
     venv/bin/python3 -m lec2.q6
 \end{verbatim}
 
-\hypertarget{the-4-bit-full-adder}{%
-\subsection{The 4-bit Full Adder}\label{the-4-bit-full-adder}}
+\subsection{The 4-bit Full Adder}\label{the-4-bit-full-adder}
 
 Now, consider, can be combine this full-adder module into a 4-bit adder?
 To do so, we will build the conceptually simple (and slightly
@@ -385,14 +409,24 @@ doing a 1-bit addition on A{[}0{]} and B{[}0{]}, producing S{[}0{]} and
 then a carry out bit. This will be passed along to the next full adder
 module to calculate A{[}1{]},B{[}1{]} and so on and so forth.
 
-\includegraphics{outputs/lec2/q7.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec2/q7.pdf}}
 
 \begin{verbatim}
     venv/bin/python3 -m lec2.q7
 \end{verbatim}
 \newpage
-\hypertarget{sequential-logic}{%
-\subsection{Sequential Logic}\label{sequential-logic}}
+\section{Data Storage}\label{data-storage}
+
+Now that we understand data representation and basic computation with
+logic gates.
+
+However, we have an open question:
+
+\begin{quote}
+How is data stored in a computer system?
+\end{quote}
+
+\subsection{Sequential Logic}\label{sequential-logic}
 
 Now, we must consider how can we ``remember'' or store information in
 our circuitry. Computation is great! But to truly make a computer, we
@@ -406,7 +440,7 @@ Inspect the circuit below.
 Consider the labeled signal 0. What is the value on all other wires in
 the circuit?
 
-\includegraphics{outputs/lec3/q1.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec3/q1.pdf}}
 
 Building off such ``feedback'' loops we can create stable storage.
 
@@ -414,8 +448,7 @@ Building off such ``feedback'' loops we can create stable storage.
     venv/bin/python3 -m lec3.q1
 \end{verbatim}
 
-\hypertarget{d-latch-truth-table}{%
-\subsection{D-Latch Truth Table}\label{d-latch-truth-table}}
+\subsection{D-Latch Truth Table}\label{d-latch-truth-table}
 
 Create a feedback loop, draw a wire connecting Q to Q' in the schematic
 below. This is a D-Latch.
@@ -425,7 +458,7 @@ stands for write-enable. Does this make sense?
 
 Now, fill out the truth table accordingly.
 
-\includegraphics{outputs/lec3/q2.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec3/q2.pdf}}
 
 \begin{verbatim}
     venv/bin/python3 -m lec3.q2
@@ -443,9 +476,8 @@ with inputs D and WE, and output Q.
   Which signal is the stored data value?
 \end{enumerate}
 
-\hypertarget{flip-flops---draw-the-waveform}{%
 \subsection{Flip Flops - Draw the
-Waveform}\label{flip-flops---draw-the-waveform}}
+Waveform}\label{flip-flops---draw-the-waveform}
 
 The next question is a bit tricky. You may have noticed from the
 previous sections that circuits are timing dependent! We must carefully
@@ -466,15 +498,14 @@ high?
 Investigate the implementation of the flip flop below and complete the
 missing waveforms given the CLK and input data.
 
-\includegraphics{outputs/lec3/q3.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec3/q3.pdf}}
 
 \begin{verbatim}
     venv/bin/python3 -m lec3.q3
 \end{verbatim}
 
-\hypertarget{finite-state-machines-binary-combination-lock}{%
 \subsection{Finite State Machines -- Binary Combination
-Lock}\label{finite-state-machines-binary-combination-lock}}
+Lock}\label{finite-state-machines-binary-combination-lock}
 
 Now we have the tools to describe more complicated logic in terms of
 inputs and some saved state.
@@ -500,21 +531,19 @@ Notice, since we can describe this logic as a truth table, this means
 that we could encode this logic with a circuit as we've done in the
 previous sections.
 
-\includegraphics{outputs/lec3/q4.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec3/q4.pdf}}
 
 \begin{verbatim}
     venv/bin/python3 -m lec3.q4
 \end{verbatim}
 \newpage
-\hypertarget{building-a-mini-cpu}{%
-\section{Building a Mini-CPU}\label{building-a-mini-cpu}}
+\section{Building a Mini-CPU}\label{building-a-mini-cpu}
 
 Now we will start to build up to constructing a full mini computer
 processor that can perform 2 operations: addition and subtraction.
 
-\hypertarget{full-4-bit-arith-unit-for-addsub}{%
 \subsection{Full 4-bit Arith Unit for
-ADD/SUB}\label{full-4-bit-arith-unit-for-addsub}}
+ADD/SUB}\label{full-4-bit-arith-unit-for-addsub}
 
 Remember the 4-bit full adder you implemented in lec2.q7? We want to
 expand the logic of the 4-bit adder to be a full ``arith'' unit.
@@ -552,14 +581,13 @@ equal? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Complete the implementation of the 4-bit arith unit below.
 
-\includegraphics{outputs/lec4/q3.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec4/q3.pdf}}
 
 \begin{verbatim}
     venv/bin/python3 -m lec4.q3
 \end{verbatim}
 
-\hypertarget{mini-computer-for-n}{%
-\subsection{Mini Computer for N!}\label{mini-computer-for-n}}
+\subsection{Mini Computer for N!}\label{mini-computer-for-n}
 
 Let's create a mini computer that can compute \(N!\).
 
@@ -583,15 +611,14 @@ To complete this task you will be creating two things:
 Complete the circuit by adding wires, registers, and control logic
 description.
 
-\includegraphics{outputs/lec4/q1.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec4/q1.pdf}}
 
 \begin{verbatim}
 venv/bin/python3 -m lec4.q1
 \end{verbatim}
 
-\hypertarget{two-operation-mini-computer}{%
 \subsection{Two Operation Mini
-Computer}\label{two-operation-mini-computer}}
+Computer}\label{two-operation-mini-computer}
 
 \begin{itemize}
 \tightlist
@@ -642,9 +669,8 @@ Consider that the program when translated into machine code is:
     venv/bin/python3 -m lec4.q3
 \end{verbatim}
 
-\hypertarget{three-operation-mini-computer}{%
 \subsection{Three Operation Mini
-Computer}\label{three-operation-mini-computer}}
+Computer}\label{three-operation-mini-computer}
 
 \begin{itemize}
 \tightlist
@@ -664,7 +690,7 @@ SUB 2
 ADD -3
 \end{verbatim}
 
-\includegraphics{outputs/lec4/q2.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec4/q2.pdf}}
 
 \begin{verbatim}
     venv/bin/python3 -m lec4.q3
@@ -686,27 +712,24 @@ ADD -3
   What must CLK cycle be set to?
 \end{itemize}
 \newpage
-\hypertarget{the-assembly-programming-language}{%
 \section{The Assembly Programming
-Language}\label{the-assembly-programming-language}}
+Language}\label{the-assembly-programming-language}
 
-\hypertarget{tracing-linear-assembly-programs}{%
 \subsection{Tracing Linear Assembly
-Programs}\label{tracing-linear-assembly-programs}}
+Programs}\label{tracing-linear-assembly-programs}
 
 We understand how a simple CPU can implement a simple assembly language.
 Now, we will start to consider: how can we represent more complicated
 programs in this assembly language?
 
-\includegraphics{outputs/lec9/q2-a1.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec9/q2-a1.pdf}}
 
-\includegraphics{outputs/lec9/q1-a1.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec9/q1-a1.pdf}}
 
-\includegraphics{outputs/lec9/q1-a2.pdf}
+\pandocbounded{\includegraphics[keepaspectratio]{outputs/lec9/q1-a2.pdf}}
 
-\hypertarget{q2.py-writing-linear-assembly-program}{%
 \subsection{q2.py writing linear assembly
-program}\label{q2.py-writing-linear-assembly-program}}
+program}\label{q2.py-writing-linear-assembly-program}
 
 \begin{itemize}
 \tightlist
@@ -714,9 +737,8 @@ program}\label{q2.py-writing-linear-assembly-program}}
   given a flow chart, write as assembly program
 \end{itemize}
 
-\hypertarget{q3.py-tracing-branching-assembly-program}{%
 \subsection{q3.py tracing branching assembly
-program}\label{q3.py-tracing-branching-assembly-program}}
+program}\label{q3.py-tracing-branching-assembly-program}
 
 \begin{itemize}
 \item
@@ -728,9 +750,8 @@ program}\label{q3.py-tracing-branching-assembly-program}}
   do while loop
 \end{itemize}
 
-\hypertarget{q4.py-writing-branching-assembly-program}{%
 \subsection{q4.py writing branching assembly
-program}\label{q4.py-writing-branching-assembly-program}}
+program}\label{q4.py-writing-branching-assembly-program}
 
 \begin{itemize}
 \tightlist

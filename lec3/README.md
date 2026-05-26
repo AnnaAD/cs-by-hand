@@ -1,3 +1,11 @@
+# Data Storage
+
+Now that we understand data representation and basic computation with logic gates.
+
+However, we have an open question:
+
+> How is data stored in a computer system?
+
 ## Sequential Logic
 
 Now, we must consider how can we "remember" or store information in our circuitry. Computation is great! But to truly make a computer, we must also have **stateful circuits** or circuits with "memory"!

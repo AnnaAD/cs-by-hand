@@ -10,7 +10,7 @@ def draw_data_row(dwg,x,y,tick_width,num_ticks,row_height, clk = True):
     if(not clk):
         tick_width = random.randint(start_width//2, start_width*2)
     dx = 0
-    high = 0        
+    high = 1       
     path_commands.append(("M", (x,y)))
     for i in range(num_ticks):
         path_commands.append(("L", (x+dx, (high*row_height)+y)))
