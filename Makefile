@@ -32,11 +32,11 @@ all_questions:
 
 	venv/bin/python3 -m lec5.q1
 	venv/bin/python3 -m lec5.q2
-
- 	venv/bin/python3 -m lec9.q2 lec9/asm_snippets/a1.s outputs/lec9/q2-a1.svg
+	
+	venv/bin/python3 -m lec9.q2 lec9/asm_snippets/a1.s outputs/lec9/q2-a1.svg
 	venv/bin/python3 -m lec9.q1 lec9/c_snippets/a1.c outputs/lec9/q1.svg
 	venv/bin/python3 -m lec9.q1 lec9/c_snippets/a2.c outputs/lec9/q1-a2.svg
-
+	
 output:
 	venv/bin/python3 convert.py
 	venv/bin/python3 export.py

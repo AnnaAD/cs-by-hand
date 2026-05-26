@@ -41,8 +41,8 @@ print(matches)
 content = matches[0]
 
 print(content)
-draw_code(dwg,10,10,300,300, content)
+draw_code(dwg,10,10,300,300, content, True, 500, 4)
 
-draw_table(dwg, 320,20, 30,20, ["rip","rdi", "rax", "rsi", "rcx","rdx"], 10)
+draw_table(dwg, 320,20, 40,20, ["rip","rdi", "rax", "rsi", "rcx","rdx"], 10)
 
 dwg.save()

@@ -29,8 +29,8 @@ print(content)
 
 
 
-draw_code(dwg,10,10,300,300, content)
+draw_code(dwg,10,10,300,300, content, True,500,4)
 
-draw_table(dwg, 320,20, 30,20, ["rip", "rax","rdx"], 3)
+draw_table(dwg, 320,20, 40,20, ["rip", "rax","rdx"], 3)
 
 dwg.save()
