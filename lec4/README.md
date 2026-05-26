@@ -67,11 +67,19 @@ ADD 0
 ADD 3
 ADD -3
 ```
+We will represent each instruction in 5 bits. Consider the high-order bit is the OPCODE. The four low-order bits are the constant.
 
-![problem](../outputs/lec4/q2.pdf)
+Consider that the program when translated into machine code is:
+```
+00000
+10000
+10011
+11101
+```
+
 <img src="../outputs/lec4/q2.svg"/>
 
-- Draw the wires to compelte the mini-computer
+- Draw the wires to complete the mini-computer
 - Highlight the "control path", highlight the "data" path.
 - What must CLK cycle be set to?
 
@@ -99,6 +107,22 @@ ADD -3
 ```
 	venv/bin/python3 -m lec4.q3
 ```
+- How should we represent these instructions in 6 bits?
+
+<div style="border:1px solid black">
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+</div>
+
+<img src="../outputs/lec4/q4.svg"/>
+
+
+- Draw the wires to complete the mini-computer
+- Highlight the "control path", highlight the "data" path.
+- What must CLK cycle be set to?
 
 
 

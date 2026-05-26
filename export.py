@@ -2,6 +2,7 @@ import pypandoc
 
 header = r"""\documentclass{article}
 \usepackage{graphicx} % Required for inserting images
+\usepackage{hyperref}
 \usepackage[margin=1in,footskip=0.25in]{geometry}
 
 \makeatletter

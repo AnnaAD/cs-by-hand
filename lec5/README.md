@@ -45,7 +45,7 @@ What is the final value stored in memory?
 - `draw_beta_processor(mode="opc")`
     - this must draw an additional BSEL mux
 
-<img src="../outputs/lec5/q2.svg">
+<img src="../outputs/lec5/q3.svg">
 
 - fill in control FSM-- given this class of opcode, what should ALUFN, WERF, BSEL be?
 - fill in the instruction `ADDC(r1,-3,r3)`
@@ -74,7 +74,7 @@ What is the final value stored in memory?
     - this must draw an additional BSEL mux
     - this must include WDSEL
 
-<img src="../outputs/lec5/q2.svg">
+<img src="../outputs/lec5/q5.svg">
 
 - fill in control FSM-- given this class of opcode, what should ALUFN, WERF, BSEL, MOE, MWE, WDSEL be?
 - fill in the instruction `LD(r1,-3,r3)`
@@ -86,19 +86,18 @@ What is the final value stored in memory?
     - this must include WDSEL
     - this must include RASEL 
 
-<img src="../outputs/lec5/q2.svg">
+<img src="../outputs/lec5/q6.svg">
 
 - fill in control FSM-- given this class of opcode, what should ALUFN, WERF, BSEL, MOE, MWE, WDSEL, RA2SEL be?
 - fill in the instruction `ST(r1,-3,r3)`
 
 ## q7.py JMP operation
 
-- `draw_beta_processor(mode="opc+ld+st+branch")`
-    - this must draw an additional BSEL mux
-    - this must include WDSEL
-    - this must include PCSEL operation
+- `draw_beta_processor(mode="opc+ld+st+jmp")`
+    - this must draw an additional PC mux
+    - this must include PCSEL control logic
 
-<img src="../outputs/lec5/q2.svg">
+<img src="../outputs/lec5/q7.svg">
 
 - fill in control FSM-- given this class of opcode, what should ALUFN, WERF, BSEL, MOE, MWE, WDSEL,RA2SEL, PCSEL be?
 
@@ -106,6 +105,9 @@ What is the final value stored in memory?
 
 
 ## q8.py Branch Operation
+
+- `draw_beta_processor(mode="opc+ld+st+jmp+branch")`
+- "Z" input to control logic
 
 - fill in the instruction `BZ(r1,-3,r3)`
 
