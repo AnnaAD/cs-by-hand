@@ -1,5 +1,36 @@
 import svgwrite
 
+def draw_table(dwg, x,y, col_width,row_height, header, num_rows):
+    width = (len(header))*col_width
+    height = num_rows*row_height
+
+    dwg.add(dwg.rect(
+            insert=(x, y),
+            size=(width, height),
+            fill="none",
+            stroke="black"
+    ))
+
+    for i in range(len(header)):
+        tx = x + i * col_width
+        dwg.add(dwg.text(
+            f"{header[i]}",
+            insert=(tx + col_width/2, y),
+            text_anchor="middle",
+            font_size=14
+        ))
+        dwg.add(dwg.line(start=(tx+col_width,y),
+            end=(tx+col_width,y+height),
+            stroke="black",
+            stroke_width=1))
+    
+    for i in range(num_rows):
+        ty = y + i*row_height
+        dwg.add(dwg.line(start=(x,ty),
+            end=(x+width,ty),
+            stroke="black",
+            stroke_width=1))
+
 def draw_truth_table(dwg,x,y,row_height, col_width, inputs, outputs):
 
     width = (len(inputs)+len(outputs))*col_width

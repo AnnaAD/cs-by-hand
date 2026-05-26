@@ -513,7 +513,7 @@ Now we will start to build up to constructing a full mini computer
 processor that can perform 2 operations: addition and subtraction.
 
 \hypertarget{full-4-bit-arith-unit-for-addsub}{%
-\section{Full 4-bit Arith Unit for
+\subsection{Full 4-bit Arith Unit for
 ADD/SUB}\label{full-4-bit-arith-unit-for-addsub}}
 
 Remember the 4-bit full adder you implemented in lec2.q7? We want to
@@ -559,7 +559,7 @@ Complete the implementation of the 4-bit arith unit below.
 \end{verbatim}
 
 \hypertarget{mini-computer-for-n}{%
-\section{Mini Computer for N!}\label{mini-computer-for-n}}
+\subsection{Mini Computer for N!}\label{mini-computer-for-n}}
 
 Let's create a mini computer that can compute \(N!\).
 
@@ -590,7 +590,7 @@ venv/bin/python3 -m lec4.q1
 \end{verbatim}
 
 \hypertarget{two-operation-mini-computer}{%
-\section{Two Operation Mini
+\subsection{Two Operation Mini
 Computer}\label{two-operation-mini-computer}}
 
 \begin{itemize}
@@ -643,7 +643,7 @@ Consider that the program when translated into machine code is:
 \end{verbatim}
 
 \hypertarget{three-operation-mini-computer}{%
-\section{Three Operation Mini
+\subsection{Three Operation Mini
 Computer}\label{three-operation-mini-computer}}
 
 \begin{itemize}
@@ -684,6 +684,59 @@ ADD -3
   Highlight the ``control path'', highlight the ``data'' path.
 \item
   What must CLK cycle be set to?
+\end{itemize}
+\newpage
+\hypertarget{the-assembly-programming-language}{%
+\section{The Assembly Programming
+Language}\label{the-assembly-programming-language}}
+
+\hypertarget{tracing-linear-assembly-programs}{%
+\subsection{Tracing Linear Assembly
+Programs}\label{tracing-linear-assembly-programs}}
+
+We understand how a simple CPU can implement a simple assembly language.
+Now, we will start to consider: how can we represent more complicated
+programs in this assembly language?
+
+\includegraphics{outputs/lec9/q2-a1.pdf}
+
+\includegraphics{outputs/lec9/q1-a1.pdf}
+
+\includegraphics{outputs/lec9/q1-a2.pdf}
+
+\hypertarget{q2.py-writing-linear-assembly-program}{%
+\subsection{q2.py writing linear assembly
+program}\label{q2.py-writing-linear-assembly-program}}
+
+\begin{itemize}
+\tightlist
+\item
+  given a flow chart, write as assembly program
+\end{itemize}
+
+\hypertarget{q3.py-tracing-branching-assembly-program}{%
+\subsection{q3.py tracing branching assembly
+program}\label{q3.py-tracing-branching-assembly-program}}
+
+\begin{itemize}
+\item
+  time-grid trace table, values of registers, rip, etc at various points
+  in execution
+\item
+  if statement
+\item
+  do while loop
+\end{itemize}
+
+\hypertarget{q4.py-writing-branching-assembly-program}{%
+\subsection{q4.py writing branching assembly
+program}\label{q4.py-writing-branching-assembly-program}}
+
+\begin{itemize}
+\tightlist
+\item
+  given a flow chart, draw in linear format with jumps, then write as
+  assembly
 \end{itemize}
 \newpage
 \end{document}

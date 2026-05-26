@@ -1,6 +1,18 @@
-## q1.py tracing linear assembly program
+# The Assembly Programming Language
 
-- time-grid trace table, values of registers, rip, etc at various points in execution
+## Tracing Linear Assembly Programs
+
+We understand how a simple CPU can implement a simple assembly language. Now, we will start to consider: how can we represent more complicated programs in this assembly language?
+
+
+![Fig1](../outputs/lec9/q2-a1.pdf)
+<img src="../outputs/lec9/q2-a1.svg"/>
+
+![Fig2](../outputs/lec9/q1-a1.pdf)
+<img src="../outputs/lec9/q1-a1.svg"/>
+
+![Fig3](../outputs/lec9/q1-a2.pdf)
+<img src="../outputs/lec9/q1-a2.svg"/>
 
 ## q2.py writing linear assembly program
 

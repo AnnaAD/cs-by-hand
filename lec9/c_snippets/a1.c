@@ -1,8 +1,9 @@
-void a1(void) {
-    long long x = 3;
-    long long y = 2;
+long long func(long long x, long long y) {
 
     if(x < 14) {
-        y += 7;
+        x -= 3;
+        y = y - x;
     }
+
+    return y;
 }

@@ -40,7 +40,7 @@ header = r"""\documentclass{article}
 """
 
 
-folders = ["lec0-1", "lec2", "lec3", "lec4"]
+folders = ["lec0-1", "lec2", "lec3", "lec4", "lec9"]
 
 output = header
 for folder in folders:

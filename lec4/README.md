@@ -2,7 +2,7 @@
 
 Now we will start to build up to constructing a full mini computer processor that can perform 2 operations: addition and subtraction.
 
-# Full 4-bit Arith Unit for ADD/SUB
+## Full 4-bit Arith Unit for ADD/SUB
 
 Remember the 4-bit full adder you implemented in lec2.q7? 
 We want to expand the logic of the 4-bit adder to be a full "arith" unit.
@@ -31,7 +31,7 @@ Complete the implementation of the 4-bit arith unit below.
 	venv/bin/python3 -m lec4.q3
 ```
 
-# Mini Computer for N! 
+## Mini Computer for N! 
 
 Let's create a mini computer that can compute $N!$.
 
@@ -52,7 +52,7 @@ venv/bin/python3 -m lec4.q1
 ```
 
 
-# Two Operation Mini Computer
+## Two Operation Mini Computer
 
 - Fetch, Decode, Execute
 - 1 register
@@ -87,7 +87,7 @@ Consider that the program when translated into machine code is:
 	venv/bin/python3 -m lec4.q3
 ```
 
-# Three Operation Mini Computer
+## Three Operation Mini Computer
 
 - 1 register
 - Arith Unit w/ subtraction logic, new control signal for ALUFN
