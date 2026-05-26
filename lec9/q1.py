@@ -5,7 +5,7 @@ from svg_truthtable import draw_table
 from svg_code import draw_code
 import subprocess
 
-from asm_transpiler import strip_lea
+from lec9.asm_transpiler import strip_lea
 
 
 import sys
