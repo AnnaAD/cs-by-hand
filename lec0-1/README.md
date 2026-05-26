@@ -1,12 +1,12 @@
 
-# q2.py Binary Representations
+# Binary Representations
 
 As humans, we are used to counting in base 10, we have 10 distinct digits: 0,1,2,3,4,5,6,7,8,9.
-When we parse a number, 1,431 for example, we understand this value as being $$1*1000 + 4*100 + 3*10 +1$$. Effectively, each digit is a *weight* applied to a power of 10.
+When we parse a number, 1,431 for example, we understand this value as being $1*1000 + 4*100 + 3*10 +1$. Effectively, each digit is a *weight* applied to a power of 10.
 
 Computers, naturally, however only have access to 2 distinct values LOW (voltage) and HIGH. Thus, it is natural to represent values in **base 2** when we are talking about data in computing systems.
 
-To work with **base 2** or **binary**, the basic same idea of weights and powers applies. However, now when we see a value 11011, we should understand this to mean 1*2^4 + 1*2^3 + 0*2^2 + 1*2^1 + 1 *2^0.
+To work with **base 2** or **binary**, the basic same idea of weights and powers applies. However, now when we see a value 11011, we should understand this to mean $1*2^4 + 1*2^3 + 0*2^2 + 1*2^1 + 1 *2^0$.
 
 To represent a decimal value in binary, work from left to right. Take out the largest possible power of two from the decimal value, write a 1 in the corresponding digit, and continue to work until you reach the "one's place".
 
@@ -16,7 +16,12 @@ To represent a decimal value in binary, work from left to right. Take out the la
 ![Fig2](../outputs/lec0-1/q2-2.pdf)
 <img src="../outputs/lec0-1/q2-1.svg"/>
 
-# q1.py - 2's Complement Circle
+```
+venv/bin/python3 -m lec0-1.q2 not 4 outputs/lec0-1/q2-1.svg
+venv/bin/python3 -m lec0-1.q2 not 6 outputs/lec0-1/q2-2.svg
+```
+
+# 2's Complement Circle
 
 Now, what about negative values? 
 
@@ -49,7 +54,11 @@ Except-- consider what happens when we add 3 to 6...
 
 This would result in **overflow** as we can not represent 9 in 4-bit 2's complement. Instead, the operation leaves us with a representation of a negative value in 4-bit 2's complement.
 
-# q2.py Binary Representations with Negatives
+```
+venv/bin/python3 -m lec0-1.q1
+```
+
+# Binary Representations with Negatives
 
 Write the following signed integer in 2's complement binary.
 
@@ -59,7 +68,12 @@ Write the following signed integer in 2's complement binary.
 ![Fig5](../outputs/lec0-1/q2-4.pdf)
 <img src="../outputs/lec0-1/q2-4.svg"/>
 
-# q3.py Binary Arithmetic
+```
+	venv/bin/python3 -m lec0-1.q2 negative 4 outputs/lec0-1/q2-3.svg
+	venv/bin/python3 -m lec0-1.q2 negative 6 outputs/lec0-1/q2-4.svg
+```
+
+# Binary Arithmetic
 
 Consider we can also do arithmetic with binary values just as we can with decimal values.
 
@@ -70,8 +84,12 @@ However, now when we do 1+1 in a single column, we must carry a 1 (from the resu
 ![Fig7](../outputs/lec0-1/q3-2.pdf)
 <img src="../outputs/lec0-1/q3-2.svg"/>
 
+```
+	venv/bin/python3 -m lec0-1.q3 outputs/lec0-1/q3-1.svg
+	venv/bin/python3 -m lec0-1.q3 outputs/lec0-1/q3-2.svg
+```
 
-# q4.py Hex/Binary Table
+# Hex to Binary, Binary to Hex
 
 Now, in computer systems it can become unwieldy and error-prone to transcribe long binary values by hand!
 Furthermore, we have seen that translating from decimal->binary or vice versa requires a bit of math.
@@ -89,8 +107,12 @@ Complete the table below.
 ![Fig8](../outputs/lec0-1/q4.pdf)
 <img src="../outputs/lec0-1/q4.svg"/>
 
+```
+	venv/bin/python3 -m lec0-1.q4
+```
 
-# q5.py Hex Representation
+
+# Hex Representation
 
 Complete the following binary->hex conversions or hex->binary conversions. This should be far easier than working with binary->decimal for example! 
 
@@ -105,3 +127,10 @@ Complete the following binary->hex conversions or hex->binary conversions. This 
 ![problem](../outputs/lec0-1/q5-4.pdf)
 <img src="../outputs/lec0-1/q5-4.svg"/>
 
+
+```
+	venv/bin/python3 -m lec0-1.q5 hex 8 outputs/lec0-1/q5-1.svg
+	venv/bin/python3 -m lec0-1.q5 bin 8 outputs/lec0-1/q5-2.svg
+	venv/bin/python3 -m lec0-1.q5 hex 16 outputs/lec0-1/q5-3.svg
+	venv/bin/python3 -m lec0-1.q5 bin 16 outputs/lec0-1/q5-4.svg
+```

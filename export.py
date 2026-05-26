@@ -4,7 +4,27 @@ header = r"""\documentclass{article}
 \usepackage{graphicx} % Required for inserting images
 \usepackage[margin=1in,footskip=0.25in]{geometry}
 
-\newcommand{\pandocbounded}[1]{\begin{center}#1\end{center}}
+\makeatletter
+\def\maxwidth{%
+  \ifdim\Gin@nat@width>\linewidth
+    \linewidth
+  \else
+    \Gin@nat@width
+  \fi
+}
+\makeatother
+
+\newcommand{\pandocbounded}[1]{%
+  \begin{center}
+    \setkeys{Gin}{width=\maxwidth, keepaspectratio}
+    #1
+  \end{center}
+}
+
+\usepackage{color}
+\usepackage{framed}
+\definecolor{shadecolor}{RGB}{200,200,248}
+\newenvironment{Shaded}{\begin{snugshade}}{\end{snugshade}}
 
 \providecommand{\tightlist}{%
   \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}

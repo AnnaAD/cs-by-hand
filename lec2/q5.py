@@ -28,6 +28,12 @@ dwg.add(dwg.text(
 draw_mux_2(dwg,60,180,100, inputs = ["A","B","C","D"], output = "Y",select_label="S[1:0]")
 
 draw_truth_table(dwg, 150, 210, 15,20, ["S[1]", "S[0]"], ["Y"])
+dwg.add(dwg.text(
+        f"You may write Y as A,B,C,D instead of a binary value",
+        insert=(50, 315),
+        text_anchor="start",
+        font_size=8
+    ))
 
 import random 
 dwg.add(dwg.text(

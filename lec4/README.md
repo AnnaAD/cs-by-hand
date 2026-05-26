@@ -1,12 +1,14 @@
+# Building a Mini-CPU
+
 Now we will start to build up to constructing a full mini computer processor that can perform 2 operations: addition and subtraction.
 
-# q3.py - Full 4-bit Arith Unit for ADD/SUB
+# Full 4-bit Arith Unit for ADD/SUB
 
 Remember the 4-bit full adder you implemented in lec2.q7? 
 We want to expand the logic of the 4-bit adder to be a full "arith" unit.
 
-This unit should use the 4-bit adder to perform addition, if the ALU bit is 0. 
-The unit should use the 4-bit adder to preform 2's-complement subtraction if the ALU bit is 1.
+- This unit should use the 4-bit adder to perform addition if the ALU bit is 0. 
+- The unit should use the 4-bit adder to preform 2's-complement subtraction if the ALU bit is 1.
 
 Eventually, we will also want to use this arith unit to perform comparison, for example.
 To do so, we will also compute 3 1-bit outputs, called "flag" bits.
@@ -25,7 +27,11 @@ Complete the implementation of the 4-bit arith unit below.
 ![problem](../outputs/lec4/q3.pdf)
 <img src="../outputs/lec4/q3.svg"/>
 
-# q1.py - mini computer for N! 
+```
+	venv/bin/python3 -m lec4.q3
+```
+
+# Mini Computer for N! 
 
 Let's create a mini computer that can compute $N!$.
 
@@ -33,8 +39,7 @@ To complete this task you will be creating two things:
 
 
 - **The Data path**-- wires, muxes, registers, etc. that combine to move the data of our computation from our two computation modules (multiplication and -1).
-- **The Control path** -- when should our computation stop? To do this, you can compute a control signal as input to our control logic module. This control logic module can implement a finite state machine and output any needed *control signals*, which our circuit can use as input.
-    - Consider, that the registers' write enable signals should likely be output of our control logic.
+- **The Control path** -- when should our computation stop? To do this, you can compute a control signal as input to our control logic module. This control logic module can implement a finite state machine and output any needed *control signals*, which our circuit can use as input. Consider, that the registers' write enable signals should likely be output of our control logic.
 
 
 Complete the circuit by adding wires, registers, and control logic description.
@@ -42,8 +47,12 @@ Complete the circuit by adding wires, registers, and control logic description.
 ![problem](../outputs/lec4/q1.pdf)
 <img src="../outputs/lec4/q1.svg"/>
 
+```
+venv/bin/python3 -m lec4.q1
+```
 
-# q2.py - mini general purpose 4-bit computer w/ instruction memory? (zero/add)?
+
+# Two Operation Mini Computer
 
 - Fetch, Decode, Execute
 - 1 register
@@ -66,7 +75,11 @@ ADD -3
 - Highlight the "control path", highlight the "data" path.
 - What must CLK cycle be set to?
 
-# q4.py - add subtraction operation?
+```
+	venv/bin/python3 -m lec4.q3
+```
+
+# Three Operation Mini Computer
 
 - 1 register
 - Arith Unit w/ subtraction logic, new control signal for ALUFN
@@ -83,7 +96,9 @@ ADD -3
 ![problem](../outputs/lec4/q2.pdf)
 <img src="../outputs/lec4/q2.svg"/>
 
-
+```
+	venv/bin/python3 -m lec4.q3
+```
 
 
 

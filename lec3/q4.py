@@ -39,10 +39,16 @@ for i in range(passcode_length+1):
                        fill="none",
                        stroke="black",
                        stroke_width=2))
+    dwg.add(dwg.text(
+            f"S{"X" if i == 0 else passcode[0:i]}",
+            insert=(20 + dx, 20+margin*4),
+            text_anchor="middle",
+            font_size=14
+            ))
     dx += width/(passcode_length+1)
 
 inputs = ["IN"]
-outputs = ["OUT"]
+outputs = ["UL"]
 
 import math
 

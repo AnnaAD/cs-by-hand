@@ -1,4 +1,4 @@
-## q1.py Sequential Logic
+## Sequential Logic
 
 Now, we must consider how can we "remember" or store information in our circuitry. Computation is great! But to truly make a computer, we must also have **stateful circuits** or circuits with "memory"!
 
@@ -13,7 +13,11 @@ Consider the labeled signal 0. What is the value on all other wires in the circu
 
 Building off such "feedback" loops we can create stable storage.
 
-## q2.py D-Latch Truth Table
+```
+    venv/bin/python3 -m lec3.q1
+```
+
+## D-Latch Truth Table
 
 Create a feedback loop, draw a wire connecting Q to Q' in the schematic below. This is a D-Latch.
 
@@ -24,12 +28,16 @@ Now, fill out the truth table accordingly.
 ![problem](../outputs/lec3/q2.pdf)
 <img src="../outputs/lec3/q2.svg"/>
 
+```
+    venv/bin/python3 -m lec3.q2
+```
+
 We will represent the mux with feedback loop as the module "D-Latch" with inputs D and WE, and output Q.
 
 1. Which signal is the input data to write to the storage?
 2. Which signal is the stored data value?
 
-## q3.py Flip Flop - Draw the Waveform
+## Flip Flops - Draw the Waveform
 
 The next question is a bit tricky. You may have noticed from the previous sections that circuits are timing dependent! We must carefully consider, how long does some particular output take to calculate.
 
@@ -42,8 +50,26 @@ Investigate the implementation of the flip flop below and complete the missing w
 ![problem](../outputs/lec3/q3.pdf)
 <img src="../outputs/lec3/q3.svg"/>
 
+```
+	venv/bin/python3 -m lec3.q3
+```
 
-## q4.py FSM -- Binary Combination Lock
+## Finite State Machines -- Binary Combination Lock
+
+Now we have the tools to describe more complicated logic in terms of inputs and some saved state.
+
+Let us implement a simple binary combination lock.
+
+Consider the diagram below. Notice, there are five possible states represented as circles: no correct digits previously inputted (SX), 1 correct digit, 2, 3, 4 (unlock!).
+
+- First, draw any **state transition arrows** from one state to another. Label each arrow with a zero/one based on what INPUT signal caused the transition.
+- Second, fill in the truth table. For every possible state, for every possible input, fill out the output state and the unlock signal.
+
+Notice, since we can describe this logic as a truth table, this means that we could encode this logic with a circuit as we've done in the previous sections.
 
 ![problem](../outputs/lec3/q4.pdf)
 <img src="../outputs/lec3/q4.svg"/>
+
+```
+	venv/bin/python3 -m lec3.q4
+```

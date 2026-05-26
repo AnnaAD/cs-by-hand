@@ -2,7 +2,27 @@
 \usepackage{graphicx} % Required for inserting images
 \usepackage[margin=1in,footskip=0.25in]{geometry}
 
-\newcommand{\pandocbounded}[1]{\begin{center}#1\end{center}}
+\makeatletter
+\def\maxwidth{%
+  \ifdim\Gin@nat@width>\linewidth
+    \linewidth
+  \else
+    \Gin@nat@width
+  \fi
+}
+\makeatother
+
+\newcommand{\pandocbounded}[1]{%
+  \begin{center}
+    \setkeys{Gin}{width=\maxwidth, keepaspectratio}
+    #1
+  \end{center}
+}
+
+\usepackage{color}
+\usepackage{framed}
+\definecolor{shadecolor}{RGB}{200,200,248}
+\newenvironment{Shaded}{\begin{snugshade}}{\end{snugshade}}
 
 \providecommand{\tightlist}{%
   \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
@@ -14,12 +34,11 @@
 \begin{document}
 
 \maketitle
-\section{q2.py Binary
-Representations}\label{q2.py-binary-representations}
+\section{Binary Representations}\label{binary-representations}
 
 As humans, we are used to counting in base 10, we have 10 distinct
 digits: 0,1,2,3,4,5,6,7,8,9. When we parse a number, 1,431 for example,
-we understand this value as being \[1*1000 + 4*100 + 3*10 +1\].
+we understand this value as being \(1*1000 + 4*100 + 3*10 +1\).
 Effectively, each digit is a \emph{weight} applied to a power of 10.
 
 Computers, naturally, however only have access to 2 distinct values LOW
@@ -28,8 +47,8 @@ Computers, naturally, however only have access to 2 distinct values LOW
 
 To work with \textbf{base 2} or \textbf{binary}, the basic same idea of
 weights and powers applies. However, now when we see a value 11011, we
-should understand this to mean 1\emph{2\^{}4 + 1}2\^{}3 + 0\emph{2\^{}2
-+ 1}2\^{}1 + 1 *2\^{}0.
+should understand this to mean
+\(1*2^4 + 1*2^3 + 0*2^2 + 1*2^1 + 1 *2^0\).
 
 To represent a decimal value in binary, work from left to right. Take
 out the largest possible power of two from the decimal value, write a 1
@@ -40,8 +59,12 @@ in the corresponding digit, and continue to work until you reach the
 
 \pandocbounded{\includegraphics[keepaspectratio]{outputs/lec0-1/q2-2.pdf}}
 
-\section{q1.py - 2's Complement
-Circle}\label{q1.py---2s-complement-circle}
+\begin{verbatim}
+venv/bin/python3 -m lec0-1.q2 not 4 outputs/lec0-1/q2-1.svg
+venv/bin/python3 -m lec0-1.q2 not 6 outputs/lec0-1/q2-2.svg
+\end{verbatim}
+
+\section{2's Complement Circle}\label{s-complement-circle}
 
 Now, what about negative values?
 
@@ -90,8 +113,12 @@ This would result in \textbf{overflow} as we can not represent 9 in
 4-bit 2's complement. Instead, the operation leaves us with a
 representation of a negative value in 4-bit 2's complement.
 
-\section{q2.py Binary Representations with
-Negatives}\label{q2.py-binary-representations-with-negatives}
+\begin{verbatim}
+venv/bin/python3 -m lec0-1.q1
+\end{verbatim}
+
+\section{Binary Representations with
+Negatives}\label{binary-representations-with-negatives}
 
 Write the following signed integer in 2's complement binary.
 
@@ -99,7 +126,12 @@ Write the following signed integer in 2's complement binary.
 
 \pandocbounded{\includegraphics[keepaspectratio]{outputs/lec0-1/q2-4.pdf}}
 
-\section{q3.py Binary Arithmetic}\label{q3.py-binary-arithmetic}
+\begin{verbatim}
+    venv/bin/python3 -m lec0-1.q2 negative 4 outputs/lec0-1/q2-3.svg
+    venv/bin/python3 -m lec0-1.q2 negative 6 outputs/lec0-1/q2-4.svg
+\end{verbatim}
+
+\section{Binary Arithmetic}\label{binary-arithmetic}
 
 Consider we can also do arithmetic with binary values just as we can
 with decimal values.
@@ -111,7 +143,13 @@ carry a ``1'' to the tens place from adding 5+5 in decimal.)
 \pandocbounded{\includegraphics[keepaspectratio]{outputs/lec0-1/q3-1.pdf}}
 \pandocbounded{\includegraphics[keepaspectratio]{outputs/lec0-1/q3-2.pdf}}
 
-\section{q4.py Hex/Binary Table}\label{q4.py-hexbinary-table}
+\begin{verbatim}
+    venv/bin/python3 -m lec0-1.q3 outputs/lec0-1/q3-1.svg
+    venv/bin/python3 -m lec0-1.q3 outputs/lec0-1/q3-2.svg
+\end{verbatim}
+
+\section{Hex to Binary, Binary to
+Hex}\label{hex-to-binary-binary-to-hex}
 
 Now, in computer systems it can become unwieldy and error-prone to
 transcribe long binary values by hand! Furthermore, we have seen that
@@ -141,7 +179,11 @@ Complete the table below.
 
 \pandocbounded{\includegraphics[keepaspectratio]{outputs/lec0-1/q4.pdf}}
 
-\section{q5.py Hex Representation}\label{q5.py-hex-representation}
+\begin{verbatim}
+    venv/bin/python3 -m lec0-1.q4
+\end{verbatim}
+
+\section{Hex Representation}\label{hex-representation}
 
 Complete the following binary-\textgreater hex conversions or
 hex-\textgreater binary conversions. This should be far easier than
@@ -153,11 +195,16 @@ working with binary-\textgreater decimal for example!
 \pandocbounded{\includegraphics[keepaspectratio]{outputs/lec0-1/q5-2.pdf}}
 \pandocbounded{\includegraphics[keepaspectratio]{outputs/lec0-1/q5-3.pdf}}
 \pandocbounded{\includegraphics[keepaspectratio]{outputs/lec0-1/q5-4.pdf}}
-\newpage
-\subsection{q1.py SOP Expression}\label{q1.py-sop-expression}
 
-\subsection{q2.py Logic Gates and Truth
-Tables}\label{q2.py-logic-gates-and-truth-tables}
+\begin{verbatim}
+    venv/bin/python3 -m lec0-1.q5 hex 8 outputs/lec0-1/q5-1.svg
+    venv/bin/python3 -m lec0-1.q5 bin 8 outputs/lec0-1/q5-2.svg
+    venv/bin/python3 -m lec0-1.q5 hex 16 outputs/lec0-1/q5-3.svg
+    venv/bin/python3 -m lec0-1.q5 bin 16 outputs/lec0-1/q5-4.svg
+\end{verbatim}
+\newpage
+\subsection{Logic Gates and Truth
+Tables}\label{logic-gates-and-truth-tables}
 
 A fundamental computer of computer circuitry is the logic gate. Logic
 gates take in two signals (HIGH/LOW voltages) and output a HIGH or LOW
@@ -180,7 +227,7 @@ Below, we have:
   XOR (produces a 1 if either, but not both, A and B are 1. Otherwise
   0.)
 \item
-  NAND (not and) (produces a 1 if A and B are 0. Otherwise 1)
+  NAND (not and) (produces a 0 if A and B are 1. Otherwise 0)
 \item
   NOR (not or) (produces a 0 if either A and B, or both, are 1.
   Otherwise 1.)
@@ -209,8 +256,12 @@ corresponding A and B values.
 
 \pandocbounded{\includegraphics[keepaspectratio]{outputs/lec2/q2.pdf}}
 
-\subsection{q3.py Truth Table, SOP, Draw the
-circuit}\label{q3.py-truth-table-sop-draw-the-circuit}
+\begin{verbatim}
+    venv/bin/python3 -m lec2.q2
+\end{verbatim}
+
+\subsection{Truth Table, Sum of Products, Draw the
+Circuit}\label{truth-table-sum-of-products-draw-the-circuit}
 
 Now, any logic table can be expressed as a ``sum of products expression
 (SOP)''. In turn, any SOP expression can be represented in circuitry!
@@ -235,7 +286,11 @@ by a bar \(\bar{A}\).
 
 \pandocbounded{\includegraphics[keepaspectratio]{outputs/lec2/q3.pdf}}
 
-\subsection{q4.py Timing Delays}\label{q4.py-timing-delays}
+\begin{verbatim}
+    venv/bin/python3 -m lec2.q3
+\end{verbatim}
+
+\subsection{Timing}\label{timing}
 
 Now, circuits are real-world components. Like all real-world processes,
 they take time to run and compute!
@@ -266,22 +321,33 @@ from the output until the propagation delay has passed.
 
 \pandocbounded{\includegraphics[keepaspectratio]{outputs/lec2/q4.pdf}}
 
-\subsection{q5.py Control circuits-- MUX Truth Table,
-Implementation}\label{q5.py-control-circuits-mux-truth-table-implementation}
+\begin{verbatim}
+    venv/bin/python3 -m lec2.q4
+\end{verbatim}
+
+\subsection{Multiplexers}\label{multiplexers}
 
 Now, a common control component that will be useful for us is known as
-the ``multiplexer''.
+the ``multiplexer'' or MUX.
 
 A 2-way multiplexer takes in two inputs, and uses a third input, a
 ``select bit'' to indicate if we want the output to be the 0th input
 (S=0) or the 1st input (1st, S=1).
 
-A n-way multiplexer takes in N inputs, and \texttt{ceil(log\_2(N))}
-select bits to describe which of the N inputs to chose from.
+MUXes come in many sizes, depending on the number of select inputs. A
+MUX with \(K\) select inputs will choose between the values of \(2^K\)
+data inputs.
+
+Thus, we will need \texttt{ceil(log\_2(K))} select bits to describe
+which of the K inputs to chose from.
 
 \pandocbounded{\includegraphics[keepaspectratio]{outputs/lec2/q5.pdf}}
 
-\subsection{q6.py Full Adder}\label{q6.py-full-adder}
+\begin{verbatim}
+    venv/bin/python3 -m lec2.q5
+\end{verbatim}
+
+\subsection{The Full Adder}\label{the-full-adder}
 
 Now, remember from the last section how we did binary arithmetic. Can we
 represent that operation in circuitry?
@@ -295,7 +361,11 @@ SOP expression, and then a circuit.
 
 \pandocbounded{\includegraphics[keepaspectratio]{outputs/lec2/q6.pdf}}
 
-\subsection{q7.py 4-bit full adder}\label{q7.py-4-bit-full-adder}
+\begin{verbatim}
+    venv/bin/python3 -m lec2.q6
+\end{verbatim}
+
+\subsection{The 4-bit Full Adder}\label{the-4-bit-full-adder}
 
 Now, consider, can be combine this full-adder module into a 4-bit adder?
 To do so, we will build the conceptually simple (and slightly
@@ -305,8 +375,12 @@ then a carry out bit. This will be passed along to the next full adder
 module to calculate A{[}1{]},B{[}1{]} and so on and so forth.
 
 \pandocbounded{\includegraphics[keepaspectratio]{outputs/lec2/q7.pdf}}
+
+\begin{verbatim}
+    venv/bin/python3 -m lec2.q7
+\end{verbatim}
 \newpage
-\subsection{q1.py Sequential Logic}\label{q1.py-sequential-logic}
+\subsection{Sequential Logic}\label{sequential-logic}
 
 Now, we must consider how can we ``remember'' or store information in
 our circuitry. Computation is great! But to truly make a computer, we
@@ -324,7 +398,11 @@ the circuit?
 
 Building off such ``feedback'' loops we can create stable storage.
 
-\subsection{q2.py D-Latch Truth Table}\label{q2.py-d-latch-truth-table}
+\begin{verbatim}
+    venv/bin/python3 -m lec3.q1
+\end{verbatim}
+
+\subsection{D-Latch Truth Table}\label{d-latch-truth-table}
 
 Create a feedback loop, draw a wire connecting Q to Q' in the schematic
 below. This is a D-Latch.
@@ -335,6 +413,10 @@ stands for write-enable. Does this make sense?
 Now, fill out the truth table accordingly.
 
 \pandocbounded{\includegraphics[keepaspectratio]{outputs/lec3/q2.pdf}}
+
+\begin{verbatim}
+    venv/bin/python3 -m lec3.q2
+\end{verbatim}
 
 We will represent the mux with feedback loop as the module ``D-Latch''
 with inputs D and WE, and output Q.
@@ -348,8 +430,8 @@ with inputs D and WE, and output Q.
   Which signal is the stored data value?
 \end{enumerate}
 
-\subsection{q3.py Flip Flop - Draw the
-Waveform}\label{q3.py-flip-flop---draw-the-waveform}
+\subsection{Flip Flops - Draw the
+Waveform}\label{flip-flops---draw-the-waveform}
 
 The next question is a bit tricky. You may have noticed from the
 previous sections that circuits are timing dependent! We must carefully
@@ -372,23 +454,63 @@ missing waveforms given the CLK and input data.
 
 \pandocbounded{\includegraphics[keepaspectratio]{outputs/lec3/q3.pdf}}
 
-\subsection{q4.py FSM -- Binary Combination
-Lock}\label{q4.py-fsm-binary-combination-lock}
+\begin{verbatim}
+    venv/bin/python3 -m lec3.q3
+\end{verbatim}
+
+\subsection{Finite State Machines -- Binary Combination
+Lock}\label{finite-state-machines-binary-combination-lock}
+
+Now we have the tools to describe more complicated logic in terms of
+inputs and some saved state.
+
+Let us implement a simple binary combination lock.
+
+Consider the diagram below. Notice, there are five possible states
+represented as circles: no correct digits previously inputted (SX), 1
+correct digit, 2, 3, 4 (unlock!).
+
+\begin{itemize}
+\tightlist
+\item
+  First, draw any \textbf{state transition arrows} from one state to
+  another. Label each arrow with a zero/one based on what INPUT signal
+  caused the transition.
+\item
+  Second, fill in the truth table. For every possible state, for every
+  possible input, fill out the output state and the unlock signal.
+\end{itemize}
+
+Notice, since we can describe this logic as a truth table, this means
+that we could encode this logic with a circuit as we've done in the
+previous sections.
 
 \pandocbounded{\includegraphics[keepaspectratio]{outputs/lec3/q4.pdf}}
+
+\begin{verbatim}
+    venv/bin/python3 -m lec3.q4
+\end{verbatim}
 \newpage
+\section{Building a Mini-CPU}\label{building-a-mini-cpu}
+
 Now we will start to build up to constructing a full mini computer
 processor that can perform 2 operations: addition and subtraction.
 
-\section{q3.py - Full 4-bit Arith Unit for
-ADD/SUB}\label{q3.py---full-4-bit-arith-unit-for-addsub}
+\section{Full 4-bit Arith Unit for
+ADD/SUB}\label{full-4-bit-arith-unit-for-addsub}
 
 Remember the 4-bit full adder you implemented in lec2.q7? We want to
 expand the logic of the 4-bit adder to be a full ``arith'' unit.
 
-This unit should use the 4-bit adder to perform addition, if the ALU bit
-is 0. The unit should use the 4-bit adder to preform 2's-complement
-subtraction if the ALU bit is 1.
+\begin{itemize}
+\tightlist
+\item
+  This unit should use the 4-bit adder to perform addition if the ALU
+  bit is 0.
+\item
+  The unit should use the 4-bit adder to preform 2's-complement
+  subtraction if the ALU bit is 1.
+\end{itemize}
 
 Eventually, we will also want to use this arith unit to perform
 comparison, for example. To do so, we will also compute 3 1-bit outputs,
@@ -415,8 +537,11 @@ Complete the implementation of the 4-bit arith unit below.
 
 \pandocbounded{\includegraphics[keepaspectratio]{outputs/lec4/q3.pdf}}
 
-\section{q1.py - mini computer for
-N!}\label{q1.py---mini-computer-for-n}
+\begin{verbatim}
+    venv/bin/python3 -m lec4.q3
+\end{verbatim}
+
+\section{Mini Computer for N!}\label{mini-computer-for-n}
 
 Let's create a mini computer that can compute \(N!\).
 
@@ -433,14 +558,8 @@ To complete this task you will be creating two things:
   this, you can compute a control signal as input to our control logic
   module. This control logic module can implement a finite state machine
   and output any needed \emph{control signals}, which our circuit can
-  use as input.
-
-  \begin{itemize}
-  \tightlist
-  \item
-    Consider, that the registers' write enable signals should likely be
-    output of our control logic.
-  \end{itemize}
+  use as input. Consider, that the registers' write enable signals
+  should likely be output of our control logic.
 \end{itemize}
 
 Complete the circuit by adding wires, registers, and control logic
@@ -448,9 +567,11 @@ description.
 
 \pandocbounded{\includegraphics[keepaspectratio]{outputs/lec4/q1.pdf}}
 
-\section{q2.py - mini general purpose 4-bit computer w/ instruction
-memory?
-(zero/add)?}\label{q2.py---mini-general-purpose-4-bit-computer-w-instruction-memory-zeroadd}
+\begin{verbatim}
+venv/bin/python3 -m lec4.q1
+\end{verbatim}
+
+\section{Two Operation Mini Computer}\label{two-operation-mini-computer}
 
 \begin{itemize}
 \tightlist
@@ -487,8 +608,12 @@ ADD -3
   What must CLK cycle be set to?
 \end{itemize}
 
-\section{q4.py - add subtraction
-operation?}\label{q4.py---add-subtraction-operation}
+\begin{verbatim}
+    venv/bin/python3 -m lec4.q3
+\end{verbatim}
+
+\section{Three Operation Mini
+Computer}\label{three-operation-mini-computer}
 
 \begin{itemize}
 \tightlist
@@ -509,5 +634,9 @@ ADD -3
 \end{verbatim}
 
 \pandocbounded{\includegraphics[keepaspectratio]{outputs/lec4/q2.pdf}}
+
+\begin{verbatim}
+    venv/bin/python3 -m lec4.q3
+\end{verbatim}
 \newpage
 \end{document}

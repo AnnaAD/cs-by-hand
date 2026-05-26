@@ -1,6 +1,5 @@
-## q1.py SOP Expression
 
-## q2.py Logic Gates and Truth Tables
+## Logic Gates and Truth Tables
 
 A fundamental computer of computer circuitry is the logic gate. Logic gates take in two signals (HIGH/LOW voltages) and output a HIGH or LOW signal in turn.
 
@@ -28,7 +27,11 @@ On the right side of the bolded line, fill in the output given the corresponding
 ![problem](../outputs/lec2/q2.pdf)
 <img src="../outputs/lec2/q2.svg"/>
 
-## q3.py Truth Table, SOP, Draw the circuit
+```
+	venv/bin/python3 -m lec2.q2
+```
+
+## Truth Table, Sum of Products, Draw the Circuit
 
 Now, any logic table can be expressed as a "sum of products expression (SOP)". In turn, any SOP expression can be represented in circuitry! Thus, any truth table can be turned into a circuit.
 
@@ -47,7 +50,11 @@ Note, that OR is often represented by addition: $+$, AND is represented via mult
 ![problem](../outputs/lec2/q3.pdf)
 <img src="../outputs/lec2/q3.svg"/>
 
-## q4.py Timing Delays
+```
+	venv/bin/python3 -m lec2.q3
+```
+
+## Timing
 
 Now, circuits are real-world components. Like all real-world processes, they take time to run and compute!
 
@@ -65,19 +72,28 @@ Effectively, when building a circuit and combining modules, after giving new inp
 ![problem](../outputs/lec2/q4.pdf)
 <img src="../outputs/lec2/q4.svg"/>
 
+```
+	venv/bin/python3 -m lec2.q4
+```
 
-## q5.py Control circuits-- MUX Truth Table, Implementation
 
-Now, a common control component that will be useful for us is known as the "multiplexer". 
+## Multiplexers 
+
+Now, a common control component that will be useful for us is known as the "multiplexer" or MUX. 
 
 A 2-way multiplexer takes in two inputs, and uses a third input, a "select bit" to indicate if we want the output to be the  0th input (S=0) or the 1st input (1st, S=1).
 
-A n-way multiplexer takes in N inputs, and `ceil(log_2(N))` select bits to describe which of the N inputs to chose from.
+
+MUXes come in many sizes, depending on the number of select inputs. A MUX with $K$ select inputs will choose between the values of $2^K$ data inputs.Thus, we will need `ceil(log_2(K))` select bits to describe which of the K inputs to chose from.
 
 ![problem](../outputs/lec2/q5.pdf)
 <img src="../outputs/lec2/q5.svg"/>
 
-## q6.py Full Adder
+```
+	venv/bin/python3 -m lec2.q5
+```
+
+## The Full Adder
 
 Now, remember from the last section how we did binary arithmetic. Can we represent that operation in circuitry?
 
@@ -88,9 +104,17 @@ Just as before, we can represent this scenario as a truth table, then an SOP exp
 ![problem](../outputs/lec2/q6.pdf)
 <img src="../outputs/lec2/q6.svg"/>
 
-## q7.py 4-bit full adder
+```
+	venv/bin/python3 -m lec2.q6
+```
+
+## The 4-bit Full Adder
 
 Now, consider, can be combine this full-adder module into a 4-bit adder? To do so, we will build the conceptually simple (and slightly inefficient) **ripple carry adder**. This adder will work by first doing a 1-bit addition on A[0] and B[0], producing S[0] and then a carry out bit. This will be passed along to the next full adder module to calculate A[1],B[1] and so on and so forth.
 
 ![problem](../outputs/lec2/q7.pdf)
 <img src="../outputs/lec2/q7.svg"/>
+
+```
+	venv/bin/python3 -m lec2.q7
+```

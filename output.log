@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2023.10.16)  6 APR 2026 12:42
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2023.10.16)  6 MAY 2026 11:23
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -69,6 +69,23 @@ Package: iftex 2022/02/03 v1.0f TeX engine tests
 \Gm@layoutvoffset=\dimen150
 \Gm@dimlist=\toks17
 )
+(/usr/local/texlive/2023/texmf-dist/tex/latex/graphics/color.sty
+Package: color 2022/01/06 v1.3d Standard LaTeX Color (DPC)
+
+(/usr/local/texlive/2023/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package color Info: Driver file: pdftex.def on input line 149.
+
+(/usr/local/texlive/2023/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/local/texlive/2023/texmf-dist/tex/latex/framed/framed.sty
+Package: framed 2011/10/22 v 0.96: framed or shaded text with page breaks
+\OuterFrameSep=\skip50
+\fb@frw=\dimen151
+\fb@frh=\dimen152
+\FrameRule=\dimen153
+\FrameSep=\dimen154
+)
 (/usr/local/texlive/2023/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2023-01-16 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count196
@@ -77,31 +94,31 @@ File: l3backend-pdftex.def 2023-01-16 L3 backend support: PDF output (pdfTeX)
 (./output.aux)
 \openout1 = `output.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 14.
-LaTeX Font Info:    ... okay on input line 14.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 14.
-LaTeX Font Info:    ... okay on input line 14.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 14.
-LaTeX Font Info:    ... okay on input line 14.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 14.
-LaTeX Font Info:    ... okay on input line 14.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 14.
-LaTeX Font Info:    ... okay on input line 14.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 14.
-LaTeX Font Info:    ... okay on input line 14.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 14.
-LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
 
 (/usr/local/texlive/2023/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count197
-\scratchdimen=\dimen151
+\scratchdimen=\dimen155
 \scratchbox=\box52
 \nofMPsegments=\count198
 \nofMParguments=\count199
 \everyMPshowfont=\toks18
 \MPscratchCnt=\count266
-\MPscratchDim=\dimen152
+\MPscratchDim=\dimen156
 \MPnumerator=\count267
 \makeMPintoPDFobject=\count268
 \everyMPtoPDFconversion=\toks19
@@ -149,15 +166,15 @@ e
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <12> on input line 16.
+(Font)              <12> on input line 36.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 16.
+(Font)              <8> on input line 36.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 16.
+(Font)              <6> on input line 36.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <7> on input line 22.
+(Font)              <7> on input line 41.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <5> on input line 22.
+(Font)              <5> on input line 41.
 
 
 pdfTeX warning: pdflatex (file ./outputs/lec0-1/q2-1.pdf): PDF inclusion: found
@@ -165,8 +182,8 @@ pdfTeX warning: pdflatex (file ./outputs/lec0-1/q2-1.pdf): PDF inclusion: found
 <outputs/lec0-1/q2-1.pdf, id=1, 150.5625pt x 75.28125pt>
 File: outputs/lec0-1/q2-1.pdf Graphic file (type pdf)
 <use outputs/lec0-1/q2-1.pdf>
-Package pdftex.def Info: outputs/lec0-1/q2-1.pdf  used on input line 39.
-(pdftex.def)             Requested size: 150.56212pt x 75.28105pt.
+Package pdftex.def Info: outputs/lec0-1/q2-1.pdf  used on input line 58.
+(pdftex.def)             Requested size: 150.56212pt x 75.28793pt.
 
 
 pdfTeX warning: pdflatex (file ./outputs/lec0-1/q2-2.pdf): PDF inclusion: found
@@ -174,15 +191,15 @@ pdfTeX warning: pdflatex (file ./outputs/lec0-1/q2-2.pdf): PDF inclusion: found
 <outputs/lec0-1/q2-2.pdf, id=2, 210.7875pt x 75.28125pt>
 File: outputs/lec0-1/q2-2.pdf Graphic file (type pdf)
 <use outputs/lec0-1/q2-2.pdf>
-Package pdftex.def Info: outputs/lec0-1/q2-2.pdf  used on input line 41.
-(pdftex.def)             Requested size: 210.78699pt x 75.28105pt.
-LaTeX Font Info:    Trying to load font information for OML+cmr on input line 5
-2.
+Package pdftex.def Info: outputs/lec0-1/q2-2.pdf  used on input line 60.
+(pdftex.def)             Requested size: 210.78699pt x 75.2822pt.
+LaTeX Font Info:    Trying to load font information for OML+cmr on input line 7
+5.
 (/usr/local/texlive/2023/texmf-dist/tex/latex/base/omlcmr.fd
 File: omlcmr.fd 2022/07/10 v2.5l Standard LaTeX font definitions
 )
 LaTeX Font Info:    Font shape `OML/cmr/m/n' in size <10> not available
-(Font)              Font shape `OML/cmm/m/it' tried instead on input line 52.
+(Font)              Font shape `OML/cmm/m/it' tried instead on input line 75.
 
 
 pdfTeX warning: pdflatex (file ./outputs/lec0-1/q1.pdf): PDF inclusion: found P
@@ -190,8 +207,8 @@ DF version <1.7>, but at most version <1.5> allowed
 <outputs/lec0-1/q1.pdf, id=3, 451.6875pt x 451.6875pt>
 File: outputs/lec0-1/q1.pdf Graphic file (type pdf)
 <use outputs/lec0-1/q1.pdf>
-Package pdftex.def Info: outputs/lec0-1/q1.pdf  used on input line 65.
-(pdftex.def)             Requested size: 451.68639pt x 451.68639pt.
+Package pdftex.def Info: outputs/lec0-1/q1.pdf  used on input line 88.
+(pdftex.def)             Requested size: 451.68639pt x 451.71394pt.
 [1
 
 {/usr/local/texlive/2023/texmf-var/fonts/map/pdftex/updmap/pdftex.map} <./outpu
@@ -203,38 +220,38 @@ ple pdfs with page group included in a single page
 
 pdfTeX warning: pdflatex (file ./outputs/lec0-1/q2-3.pdf): PDF inclusion: found
  PDF version <1.7>, but at most version <1.5> allowed
-<outputs/lec0-1/q2-3.pdf, id=43, 150.5625pt x 75.28125pt>
+<outputs/lec0-1/q2-3.pdf, id=45, 150.5625pt x 75.28125pt>
 File: outputs/lec0-1/q2-3.pdf Graphic file (type pdf)
 <use outputs/lec0-1/q2-3.pdf>
-Package pdftex.def Info: outputs/lec0-1/q2-3.pdf  used on input line 98.
-(pdftex.def)             Requested size: 150.56212pt x 75.28105pt.
+Package pdftex.def Info: outputs/lec0-1/q2-3.pdf  used on input line 125.
+(pdftex.def)             Requested size: 150.56212pt x 75.28793pt.
 
 
 pdfTeX warning: pdflatex (file ./outputs/lec0-1/q2-4.pdf): PDF inclusion: found
  PDF version <1.7>, but at most version <1.5> allowed
-<outputs/lec0-1/q2-4.pdf, id=44, 210.7875pt x 75.28125pt>
+<outputs/lec0-1/q2-4.pdf, id=46, 210.7875pt x 75.28125pt>
 File: outputs/lec0-1/q2-4.pdf Graphic file (type pdf)
 <use outputs/lec0-1/q2-4.pdf>
-Package pdftex.def Info: outputs/lec0-1/q2-4.pdf  used on input line 100.
-(pdftex.def)             Requested size: 210.78699pt x 75.28105pt.
+Package pdftex.def Info: outputs/lec0-1/q2-4.pdf  used on input line 127.
+(pdftex.def)             Requested size: 210.78699pt x 75.2822pt.
 
 
 pdfTeX warning: pdflatex (file ./outputs/lec0-1/q3-1.pdf): PDF inclusion: found
  PDF version <1.7>, but at most version <1.5> allowed
-<outputs/lec0-1/q3-1.pdf, id=45, 150.5625pt x 225.84375pt>
+<outputs/lec0-1/q3-1.pdf, id=47, 150.5625pt x 225.84375pt>
 File: outputs/lec0-1/q3-1.pdf Graphic file (type pdf)
 <use outputs/lec0-1/q3-1.pdf>
-Package pdftex.def Info: outputs/lec0-1/q3-1.pdf  used on input line 111.
-(pdftex.def)             Requested size: 150.56212pt x 225.84319pt.
+Package pdftex.def Info: outputs/lec0-1/q3-1.pdf  used on input line 143.
+(pdftex.def)             Requested size: 150.56212pt x 225.86386pt.
 
 
 pdfTeX warning: pdflatex (file ./outputs/lec0-1/q3-2.pdf): PDF inclusion: found
  PDF version <1.7>, but at most version <1.5> allowed
-<outputs/lec0-1/q3-2.pdf, id=46, 150.5625pt x 225.84375pt>
+<outputs/lec0-1/q3-2.pdf, id=48, 150.5625pt x 225.84375pt>
 File: outputs/lec0-1/q3-2.pdf Graphic file (type pdf)
 <use outputs/lec0-1/q3-2.pdf>
-Package pdftex.def Info: outputs/lec0-1/q3-2.pdf  used on input line 112.
-(pdftex.def)             Requested size: 150.56212pt x 225.84319pt.
+Package pdftex.def Info: outputs/lec0-1/q3-2.pdf  used on input line 144.
+(pdftex.def)             Requested size: 150.56212pt x 225.86386pt.
 [3 <./outputs/lec0-1/q2-3.pdf> <./outputs/lec0-1/q2-4.pdf
 
 pdfTeX warning: pdflatex (file ./outputs/lec0-1/q2-4.pdf): PDF inclusion: multi
@@ -247,57 +264,47 @@ ple pdfs with page group included in a single page
 
 pdfTeX warning: pdflatex (file ./outputs/lec0-1/q4.pdf): PDF inclusion: found P
 DF version <1.7>, but at most version <1.5> allowed
-<outputs/lec0-1/q4.pdf, id=72, 210.7875pt x 557.08125pt>
+<outputs/lec0-1/q4.pdf, id=74, 210.7875pt x 557.08125pt>
 File: outputs/lec0-1/q4.pdf Graphic file (type pdf)
 <use outputs/lec0-1/q4.pdf>
-Package pdftex.def Info: outputs/lec0-1/q4.pdf  used on input line 142.
-(pdftex.def)             Requested size: 210.78699pt x 557.0799pt.
-[4 <./outputs/lec0-1/q3-2.pdf>]
+Package pdftex.def Info: outputs/lec0-1/q4.pdf  used on input line 180.
+(pdftex.def)             Requested size: 210.78699pt x 557.0884pt.
+[4 <./outputs/lec0-1/q3-2.pdf>] [5 <./outputs/lec0-1/q4.pdf>]
 
 pdfTeX warning: pdflatex (file ./outputs/lec0-1/q5-1.pdf): PDF inclusion: found
  PDF version <1.7>, but at most version <1.5> allowed
-<outputs/lec0-1/q5-1.pdf, id=84, 271.0125pt x 105.39375pt>
+<outputs/lec0-1/q5-1.pdf, id=97, 271.0125pt x 105.39375pt>
 File: outputs/lec0-1/q5-1.pdf Graphic file (type pdf)
 <use outputs/lec0-1/q5-1.pdf>
-Package pdftex.def Info: outputs/lec0-1/q5-1.pdf  used on input line 152.
-(pdftex.def)             Requested size: 271.01183pt x 105.39348pt.
-[5 <./outputs/lec0-1/q4.pdf>]
+Package pdftex.def Info: outputs/lec0-1/q5-1.pdf  used on input line 194.
+(pdftex.def)             Requested size: 271.01183pt x 105.39668pt.
+
 
 pdfTeX warning: pdflatex (file ./outputs/lec0-1/q5-2.pdf): PDF inclusion: found
  PDF version <1.7>, but at most version <1.5> allowed
-<outputs/lec0-1/q5-2.pdf, id=96, 271.0125pt x 105.39375pt>
+<outputs/lec0-1/q5-2.pdf, id=98, 271.0125pt x 105.39375pt>
 File: outputs/lec0-1/q5-2.pdf Graphic file (type pdf)
 <use outputs/lec0-1/q5-2.pdf>
-Package pdftex.def Info: outputs/lec0-1/q5-2.pdf  used on input line 153.
-(pdftex.def)             Requested size: 271.01183pt x 105.39348pt.
+Package pdftex.def Info: outputs/lec0-1/q5-2.pdf  used on input line 195.
+(pdftex.def)             Requested size: 271.01183pt x 105.39668pt.
 
 
 pdfTeX warning: pdflatex (file ./outputs/lec0-1/q5-3.pdf): PDF inclusion: found
  PDF version <1.7>, but at most version <1.5> allowed
-<outputs/lec0-1/q5-3.pdf, id=97, 511.9125pt x 105.39375pt>
+<outputs/lec0-1/q5-3.pdf, id=99, 511.9125pt x 105.39375pt>
 File: outputs/lec0-1/q5-3.pdf Graphic file (type pdf)
 <use outputs/lec0-1/q5-3.pdf>
-Package pdftex.def Info: outputs/lec0-1/q5-3.pdf  used on input line 154.
-(pdftex.def)             Requested size: 511.91125pt x 105.39348pt.
-
-Overfull \hbox (42.15623pt too wide) in paragraph at lines 154--154
- [] 
- []
-
+Package pdftex.def Info: outputs/lec0-1/q5-3.pdf  used on input line 196.
+(pdftex.def)             Requested size: 469.75502pt x 96.71414pt.
 
 
 pdfTeX warning: pdflatex (file ./outputs/lec0-1/q5-4.pdf): PDF inclusion: found
  PDF version <1.7>, but at most version <1.5> allowed
-<outputs/lec0-1/q5-4.pdf, id=98, 511.9125pt x 105.39375pt>
+<outputs/lec0-1/q5-4.pdf, id=100, 511.9125pt x 105.39375pt>
 File: outputs/lec0-1/q5-4.pdf Graphic file (type pdf)
 <use outputs/lec0-1/q5-4.pdf>
-Package pdftex.def Info: outputs/lec0-1/q5-4.pdf  used on input line 155.
-(pdftex.def)             Requested size: 511.91125pt x 105.39348pt.
-
-Overfull \hbox (42.15623pt too wide) in paragraph at lines 155--155
- [] 
- []
-
+Package pdftex.def Info: outputs/lec0-1/q5-4.pdf  used on input line 197.
+(pdftex.def)             Requested size: 469.75502pt x 96.71414pt.
 [6 <./outputs/lec0-1/q5-1.pdf> <./outputs/lec0-1/q5-2.pdf
 
 pdfTeX warning: pdflatex (file ./outputs/lec0-1/q5-2.pdf): PDF inclusion: multi
@@ -314,83 +321,78 @@ ple pdfs with page group included in a single page
 
 pdfTeX warning: pdflatex (file ./outputs/lec2/q2.pdf): PDF inclusion: found PDF
  version <1.7>, but at most version <1.5> allowed
-<outputs/lec2/q2.pdf, id=131, 451.6875pt x 180.675pt>
+<outputs/lec2/q2.pdf, id=133, 451.6875pt x 180.675pt>
 File: outputs/lec2/q2.pdf Graphic file (type pdf)
 <use outputs/lec2/q2.pdf>
-Package pdftex.def Info: outputs/lec2/q2.pdf  used on input line 210.
-(pdftex.def)             Requested size: 451.68639pt x 180.67455pt.
+Package pdftex.def Info: outputs/lec2/q2.pdf  used on input line 257.
+(pdftex.def)             Requested size: 451.68639pt x 180.68556pt.
 
 
 pdfTeX warning: pdflatex (file ./outputs/lec2/q3.pdf): PDF inclusion: found PDF
  version <1.7>, but at most version <1.5> allowed
-<outputs/lec2/q3.pdf, id=132, 301.125pt x 526.96875pt>
+<outputs/lec2/q3.pdf, id=134, 301.125pt x 526.96875pt>
 File: outputs/lec2/q3.pdf Graphic file (type pdf)
 <use outputs/lec2/q3.pdf>
-Package pdftex.def Info: outputs/lec2/q3.pdf  used on input line 236.
-(pdftex.def)             Requested size: 301.12425pt x 526.96745pt.
+Package pdftex.def Info: outputs/lec2/q3.pdf  used on input line 287.
+(pdftex.def)             Requested size: 301.12425pt x 527.01569pt.
 [7 <./outputs/lec2/q2.pdf>] [8 <./outputs/lec2/q3.pdf>]
 
 pdfTeX warning: pdflatex (file ./outputs/lec2/q4.pdf): PDF inclusion: found PDF
  version <1.7>, but at most version <1.5> allowed
-<outputs/lec2/q4.pdf, id=156, 639.89063pt x 451.6875pt>
+<outputs/lec2/q4.pdf, id=158, 639.89063pt x 451.6875pt>
 File: outputs/lec2/q4.pdf Graphic file (type pdf)
 <use outputs/lec2/q4.pdf>
-Package pdftex.def Info: outputs/lec2/q4.pdf  used on input line 267.
-(pdftex.def)             Requested size: 639.88905pt x 451.68639pt.
-
-Overfull \hbox (170.13403pt too wide) in paragraph at lines 267--267
- [] 
- []
-
+Package pdftex.def Info: outputs/lec2/q4.pdf  used on input line 322.
+(pdftex.def)             Requested size: 469.75502pt x 331.59691pt.
 
 
 pdfTeX warning: pdflatex (file ./outputs/lec2/q5.pdf): PDF inclusion: found PDF
  version <1.7>, but at most version <1.5> allowed
-<outputs/lec2/q5.pdf, id=157, 451.6875pt x 301.125pt>
+<outputs/lec2/q5.pdf, id=159, 451.6875pt x 301.125pt>
 File: outputs/lec2/q5.pdf Graphic file (type pdf)
 <use outputs/lec2/q5.pdf>
-Package pdftex.def Info: outputs/lec2/q5.pdf  used on input line 282.
-(pdftex.def)             Requested size: 451.68639pt x 301.12425pt.
+Package pdftex.def Info: outputs/lec2/q5.pdf  used on input line 344.
+(pdftex.def)             Requested size: 451.68639pt x 301.14262pt.
 [9 <./outputs/lec2/q4.pdf>]
 
 pdfTeX warning: pdflatex (file ./outputs/lec2/q6.pdf): PDF inclusion: found PDF
  version <1.7>, but at most version <1.5> allowed
-<outputs/lec2/q6.pdf, id=171, 451.6875pt x 150.5625pt>
+<outputs/lec2/q6.pdf, id=173, 451.6875pt x 150.5625pt>
 File: outputs/lec2/q6.pdf Graphic file (type pdf)
 <use outputs/lec2/q6.pdf>
-Package pdftex.def Info: outputs/lec2/q6.pdf  used on input line 296.
-(pdftex.def)             Requested size: 451.68639pt x 150.56212pt.
-
-
-pdfTeX warning: pdflatex (file ./outputs/lec2/q7.pdf): PDF inclusion: found PDF
- version <1.7>, but at most version <1.5> allowed
-<outputs/lec2/q7.pdf, id=172, 451.6875pt x 255.95625pt>
-File: outputs/lec2/q7.pdf Graphic file (type pdf)
-<use outputs/lec2/q7.pdf>
-Package pdftex.def Info: outputs/lec2/q7.pdf  used on input line 307.
-(pdftex.def)             Requested size: 451.68639pt x 255.95561pt.
+Package pdftex.def Info: outputs/lec2/q6.pdf  used on input line 362.
+(pdftex.def)             Requested size: 451.68639pt x 150.5713pt.
 [10 <./outputs/lec2/q5.pdf> <./outputs/lec2/q6.pdf
 
 pdfTeX warning: pdflatex (file ./outputs/lec2/q6.pdf): PDF inclusion: multiple 
 pdfs with page group included in a single page
->] [11 <./outputs/lec2/q7.pdf>]
+>]
+
+pdfTeX warning: pdflatex (file ./outputs/lec2/q7.pdf): PDF inclusion: found PDF
+ version <1.7>, but at most version <1.5> allowed
+<outputs/lec2/q7.pdf, id=192, 451.6875pt x 255.95625pt>
+File: outputs/lec2/q7.pdf Graphic file (type pdf)
+<use outputs/lec2/q7.pdf>
+Package pdftex.def Info: outputs/lec2/q7.pdf  used on input line 377.
+(pdftex.def)             Requested size: 451.68639pt x 255.97122pt.
+[11 <./outputs/lec2/q7.pdf>]
 
 pdfTeX warning: pdflatex (file ./outputs/lec3/q1.pdf): PDF inclusion: found PDF
  version <1.7>, but at most version <1.5> allowed
-<outputs/lec3/q1.pdf, id=202, 451.6875pt x 105.39375pt>
+<outputs/lec3/q1.pdf, id=204, 451.6875pt x 105.39375pt>
 File: outputs/lec3/q1.pdf Graphic file (type pdf)
 <use outputs/lec3/q1.pdf>
-Package pdftex.def Info: outputs/lec3/q1.pdf  used on input line 323.
-(pdftex.def)             Requested size: 451.68639pt x 105.39348pt.
+Package pdftex.def Info: outputs/lec3/q1.pdf  used on input line 397.
+(pdftex.def)             Requested size: 451.68639pt x 105.3999pt.
 
 
 pdfTeX warning: pdflatex (file ./outputs/lec3/q2.pdf): PDF inclusion: found PDF
  version <1.7>, but at most version <1.5> allowed
-<outputs/lec3/q2.pdf, id=203, 301.125pt x 188.20313pt>
+<outputs/lec3/q2.pdf, id=205, 301.125pt x 188.20313pt>
 File: outputs/lec3/q2.pdf Graphic file (type pdf)
 <use outputs/lec3/q2.pdf>
-Package pdftex.def Info: outputs/lec3/q2.pdf  used on input line 337.
-(pdftex.def)             Requested size: 301.12425pt x 188.20265pt.
+Package pdftex.def Info: outputs/lec3/q2.pdf  used on input line 415.
+(pdftex.def)             Requested size: 301.12425pt x 188.21988pt.
 [12 <./outputs/lec3/q1.pdf> <./outputs/lec3/q2.pdf
 
 pdfTeX warning: pdflatex (file ./outputs/lec3/q2.pdf): PDF inclusion: multiple 
@@ -399,96 +401,79 @@ pdfs with page group included in a single page
 
 pdfTeX warning: pdflatex (file ./outputs/lec3/q3.pdf): PDF inclusion: found PDF
  version <1.7>, but at most version <1.5> allowed
-<outputs/lec3/q3.pdf, id=222, 451.6875pt x 444.15938pt>
+<outputs/lec3/q3.pdf, id=224, 451.6875pt x 444.15938pt>
 File: outputs/lec3/q3.pdf Graphic file (type pdf)
 <use outputs/lec3/q3.pdf>
-Package pdftex.def Info: outputs/lec3/q3.pdf  used on input line 373.
-(pdftex.def)             Requested size: 451.68639pt x 444.15828pt.
-
+Package pdftex.def Info: outputs/lec3/q3.pdf  used on input line 455.
+(pdftex.def)             Requested size: 451.68639pt x 444.18538pt.
+[13 <./outputs/lec3/q3.pdf>]
 
 pdfTeX warning: pdflatex (file ./outputs/lec3/q4.pdf): PDF inclusion: found PDF
  version <1.7>, but at most version <1.5> allowed
-<outputs/lec3/q4.pdf, id=223, 338.76563pt x 301.125pt>
+<outputs/lec3/q4.pdf, id=244, 338.76563pt x 301.125pt>
 File: outputs/lec3/q4.pdf Graphic file (type pdf)
 <use outputs/lec3/q4.pdf>
-Package pdftex.def Info: outputs/lec3/q4.pdf  used on input line 378.
-(pdftex.def)             Requested size: 338.76479pt x 301.12425pt.
-[13 <./outputs/lec3/q3.pdf>] [14 <./outputs/lec3/q4.pdf>]
+Package pdftex.def Info: outputs/lec3/q4.pdf  used on input line 488.
+(pdftex.def)             Requested size: 338.76479pt x 301.13344pt.
+[14{/usr/local/texlive/2023/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.en
+c} <./outputs/lec3/q4.pdf>]
 
 pdfTeX warning: pdflatex (file ./outputs/lec4/q3.pdf): PDF inclusion: found PDF
  version <1.7>, but at most version <1.5> allowed
-<outputs/lec4/q3.pdf, id=254, 451.6875pt x 481.8pt>
+<outputs/lec4/q3.pdf, id=257, 451.6875pt x 481.8pt>
 File: outputs/lec4/q3.pdf Graphic file (type pdf)
 <use outputs/lec4/q3.pdf>
-Package pdftex.def Info: outputs/lec4/q3.pdf  used on input line 416.
-(pdftex.def)             Requested size: 451.68639pt x 481.79881pt.
-[15{/usr/local/texlive/2023/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.en
-c}]
+Package pdftex.def Info: outputs/lec4/q3.pdf  used on input line 538.
+(pdftex.def)             Requested size: 451.68639pt x 481.82822pt.
+[15] [16 <./outputs/lec4/q3.pdf>]
 
 pdfTeX warning: pdflatex (file ./outputs/lec4/q1.pdf): PDF inclusion: found PDF
  version <1.7>, but at most version <1.5> allowed
-<outputs/lec4/q1.pdf, id=260, 526.96875pt x 647.41875pt>
+<outputs/lec4/q1.pdf, id=272, 526.96875pt x 647.41875pt>
 File: outputs/lec4/q1.pdf Graphic file (type pdf)
 <use outputs/lec4/q1.pdf>
-Package pdftex.def Info: outputs/lec4/q1.pdf  used on input line 449.
-(pdftex.def)             Requested size: 526.96745pt x 647.41716pt.
-
-Overfull \hbox (57.21243pt too wide) in paragraph at lines 449--449
- [] 
- []
-
-[16 <./outputs/lec4/q3.pdf>] [17] [18 <./outputs/lec4/q1.pdf>]
+Package pdftex.def Info: outputs/lec4/q1.pdf  used on input line 568.
+(pdftex.def)             Requested size: 469.75502pt x 577.15912pt.
+[17 <./outputs/lec4/q1.pdf>]
 
 pdfTeX warning: pdflatex (file ./outputs/lec4/q2.pdf): PDF inclusion: found PDF
  version <1.7>, but at most version <1.5> allowed
-<outputs/lec4/q2.pdf, id=286, 526.96875pt x 414.04688pt>
+<outputs/lec4/q2.pdf, id=284, 526.96875pt x 414.04688pt>
 File: outputs/lec4/q2.pdf Graphic file (type pdf)
 <use outputs/lec4/q2.pdf>
-Package pdftex.def Info: outputs/lec4/q2.pdf  used on input line 478.
-(pdftex.def)             Requested size: 526.96745pt x 414.04585pt.
-
-Overfull \hbox (57.21243pt too wide) in paragraph at lines 478--478
- [] 
- []
-
-[19 <./outputs/lec4/q2.pdf>]
+Package pdftex.def Info: outputs/lec4/q2.pdf  used on input line 599.
+(pdftex.def)             Requested size: 469.75502pt x 369.11337pt.
+[18 <./outputs/lec4/q2.pdf>]
 File: outputs/lec4/q2.pdf Graphic file (type pdf)
 <use outputs/lec4/q2.pdf>
-Package pdftex.def Info: outputs/lec4/q2.pdf  used on input line 511.
-(pdftex.def)             Requested size: 526.96745pt x 414.04585pt.
-
-Overfull \hbox (57.21243pt too wide) in paragraph at lines 511--511
- [] 
- []
-
-[20] (./output.aux)
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
- ) 
+Package pdftex.def Info: outputs/lec4/q2.pdf  used on input line 636.
+(pdftex.def)             Requested size: 469.75502pt x 369.11337pt.
+ [19] (./output.aux) ) 
 Here is how much of TeX's memory you used:
- 2088 strings out of 476025
- 36279 string characters out of 5790016
+ 2235 strings out of 476025
+ 38856 string characters out of 5790016
  1858388 words of memory out of 5000000
- 22540 multiletter control sequences out of 15000+600000
+ 22675 multiletter control sequences out of 15000+600000
  517391 words of font info for 49 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  57i,6n,62p,232b,196s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb
-></usr/local/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb>
-</usr/local/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><
-/usr/local/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></u
-sr/local/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr
-/local/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/l
-ocal/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/loca
-l/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local
-/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/local/
-texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/local/t
-exlive/2023/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb>
-Output written on output.pdf (20 pages, 384596 bytes).
+</usr/local/texlive/2023/texmf-dist/fonts/type1/public/am
+sfonts/cm/cmbx10.pfb></usr/local/texlive/2023/texmf-dist/fonts/type1/public/ams
+fonts/cm/cmbx12.pfb></usr/local/texlive/2023/texmf-dist/fonts/type1/public/amsf
+onts/cm/cmmi10.pfb></usr/local/texlive/2023/texmf-dist/fonts/type1/public/amsfo
+nts/cm/cmmi7.pfb></usr/local/texlive/2023/texmf-dist/fonts/type1/public/amsfont
+s/cm/cmr10.pfb></usr/local/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/
+cm/cmr12.pfb></usr/local/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm
+/cmr17.pfb></usr/local/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/c
+mr7.pfb></usr/local/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy
+10.pfb></usr/local/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmti1
+0.pfb></usr/local/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10
+.pfb></usr/local/texlive/2023/texmf-dist/fonts/type1/public/cm-super/sfrm1000.p
+fb>
+Output written on output.pdf (19 pages, 397769 bytes).
 PDF statistics:
- 351 PDF objects out of 1000 (max. 8388607)
- 227 compressed objects within 3 object streams
+ 353 PDF objects out of 1000 (max. 8388607)
+ 228 compressed objects within 3 object streams
  0 named destinations out of 1000 (max. 500000)
  126 words of extra memory for PDF output out of 10000 (max. 10000000)
 
