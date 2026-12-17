@@ -1,7 +1,6 @@
 # q1.py Assembly Arrays 
 
 
-
 # q2.py Assembly Data Structures with References
 
 

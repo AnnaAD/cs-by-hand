@@ -29,5 +29,4 @@ We understand how a simple CPU can implement a simple assembly language. Now, we
 
 - given a flow chart, draw in linear format with jumps, then write as assembly
 
-## q5.py Reading and Writing Memory in Assembly
 
